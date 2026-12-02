@@ -1,0 +1,48 @@
+{
+  "paper_id": "045",
+  "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+  "arxiv_id": "2611.37854",
+  "version": "arXiv:2611.37854v2, 2026-11-30",
+  "read_on": "2026-12-02",
+  "source_document": "https://arxiv.org/abs/2611.37854v2",
+  "source_url": "https://arxiv.org/pdf/2611.37854v2",
+  "sha256": "088c52502bb981d913c6802c2e596159bfc8e411213ec8ff1347370d08d688be",
+  "pages": 22,
+  "bytes": 6755765,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2611.37854v2"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2611.37854v2"
+    },
+    {
+      "role": "project",
+      "url": "https://galaxygeneralrobotics.github.io/alv/"
+    },
+    {
+      "role": "code",
+      "url": "https://github.com/GalaxyGeneralRobotics/ALV"
+    },
+    {
+      "role": "paper_license",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-02",
+    "value": "Official repository documents Action and Language code, including streaming and the bounded-lookahead decoder. Equivalent Vision release assets are not listed in that repository. Models were not run."
+  },
+  "evidence_boundaries": [
+    "Tokenizer trains on simulator-realized trajectories that passed tracking checks.",
+    "Figure 1 data volumes estimate public availability; experimental training sources are listed separately in Table S1.",
+    "Language generation uses a continuous codec latent; Vision transfers weights and predicts platform-native actions.",
+    "Table 2(b) and Table 3 report slightly different ALV success minima. Cross-tracker ranges use Table 3.",
+    "SwitchBench outcome and latency measure simulated execution. Vision real-robot policy inference time is a separate measure.",
+    "HumanoidArena and SIMPLE use per-task policies. Four physical G1 tasks were tested five times per policy and task."
+  ],
+  "author_code_executed": false
+}

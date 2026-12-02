@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-11-19",
+  "updated_on": "2026-12-02",
   "papers": [
     {
       "id": "001",
@@ -6031,6 +6031,78 @@
         "Real G1 examples are qualitative; no aggregate hardware success rate or autonomous object-manipulation benchmark is reported.",
         "Published data card has inconsistent shard-repository count; four linked repositories were verified but individual contents were not audited."
       ]
+    },
+    {
+      "id": "045",
+      "short_title": "ALV",
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "arxiv_id": "2611.37854",
+      "version": "arXiv:2611.37854v2, 2026-11-30",
+      "submitted_on": "2026-11-27",
+      "revised_on": "2026-11-30",
+      "read_on": "2026-12-02",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "brain-models",
+      "related_subcategories": [
+        "motion-control"
+      ],
+      "classification_reason": "核心贡献是预训练可执行的文字动作主干，再迁移为视觉语言动作策略。",
+      "note_path": "papers/045-alv.md",
+      "reader_path": "alv.html",
+      "library_summary": "从仿真验证的 G1 实际轨迹学习四路 RVQ，用文字和本体状态训练可在线换指令的 DiT，再迁移动作主干接入视觉。HumanoidArena 同配方对照从 62.4% 到 79.0%，四项真机任务合计 15/20。",
+      "platform": "Unitree G1; Qwen3-VL-2B-Instruct; Humanoid-GPT; SONIC; ScaleBFM",
+      "evidence": "sim-and-real",
+      "tags": [
+        "motion-tokenization",
+        "text-to-motion",
+        "flow-matching",
+        "streaming",
+        "VLA",
+        "loco-manipulation"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2611.37854v2",
+        "full_text": "https://arxiv.org/html/2611.37854v2",
+        "project": "https://galaxygeneralrobotics.github.io/alv/",
+        "code": "https://github.com/GalaxyGeneralRobotics/ALV",
+        "paper_license": "https://creativecommons.org/licenses/by/4.0/",
+        "pages": 22,
+        "sha256": "088c52502bb981d913c6802c2e596159bfc8e411213ec8ff1347370d08d688be",
+        "source_record": "assets/045-alv/source-record.json"
+      },
+      "figures_manifest": "assets/045-alv/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 2,
+          "path": "assets/045-alv/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "architecture",
+          "page": 3,
+          "path": "assets/045-alv/fig-02-architecture.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "streaming",
+          "page": 4,
+          "path": "assets/045-alv/fig-03-streaming.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "real-robot",
+          "page": 8,
+          "path": "assets/045-alv/fig-04-real-robot.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-02",
+        "value": "Official repository documents Action and Language code, including streaming and the bounded-lookahead decoder. Equivalent Vision release assets are not listed in that repository. Models were not run."
+      }
     }
   ],
   "batches": [

@@ -1,0 +1,156 @@
+{
+  "paper_id": "045",
+  "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+  "source_document": "https://arxiv.org/abs/2611.37854v2",
+  "source_url": "https://arxiv.org/pdf/2611.37854v2",
+  "source_version": "arXiv:2611.37854v2, 2026-11-30",
+  "source_sha256": "088c52502bb981d913c6802c2e596159bfc8e411213ec8ff1347370d08d688be",
+  "source_pages": 22,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-02",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Zhuo Cao, Yingsheng Zhang, Zekun Qi et al.",
+    "paper": "https://arxiv.org/abs/2611.37854v2",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 2,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.10947712418300654,
+        0.07828282828282829,
+        0.8921568627450981,
+        0.4823232323232323
+      ],
+      "crop_pdf_points": [
+        67,
+        62,
+        546,
+        382
+      ],
+      "crop_pixels": [
+        186,
+        172,
+        1517,
+        1061
+      ],
+      "dpi": 200,
+      "size_px": [
+        1331,
+        889
+      ],
+      "sha256": "e840a39daf9206fd056cf436aabd6a6ba9dd5f81f577da71696589e243cdd918",
+      "original_caption_source": "Figure 1, PDF page 2; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "architecture",
+      "pdf_page": 3,
+      "file": "fig-02-architecture.png",
+      "crop_normalized": [
+        0.10947712418300654,
+        0.08207070707070707,
+        0.8921568627450981,
+        0.4621212121212121
+      ],
+      "crop_pdf_points": [
+        67,
+        65,
+        546,
+        366
+      ],
+      "crop_pixels": [
+        186,
+        181,
+        1517,
+        1017
+      ],
+      "dpi": 200,
+      "size_px": [
+        1331,
+        836
+      ],
+      "sha256": "8168f17dea5bebc7e372ee8f3d091281b315a17f3d7a3ba40fe3a4da232ac191",
+      "original_caption_source": "Figure 2, PDF page 3; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "streaming",
+      "pdf_page": 4,
+      "file": "fig-03-streaming.png",
+      "crop_normalized": [
+        0.10947712418300654,
+        0.08207070707070707,
+        0.8921568627450981,
+        0.33585858585858586
+      ],
+      "crop_pdf_points": [
+        67,
+        65,
+        546,
+        266
+      ],
+      "crop_pixels": [
+        186,
+        181,
+        1517,
+        739
+      ],
+      "dpi": 200,
+      "size_px": [
+        1331,
+        558
+      ],
+      "sha256": "d727775fcffa8b45160402a663179168c8ea73f3aa820e00b40da92934d20b56",
+      "original_caption_source": "Figure 3, PDF page 4; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "real-robot",
+      "pdf_page": 8,
+      "file": "fig-04-real-robot.png",
+      "crop_normalized": [
+        0.10947712418300654,
+        0.3686868686868687,
+        0.8921568627450981,
+        0.5656565656565656
+      ],
+      "crop_pdf_points": [
+        67,
+        292,
+        546,
+        448
+      ],
+      "crop_pixels": [
+        186,
+        811,
+        1517,
+        1244
+      ],
+      "dpi": 200,
+      "size_px": [
+        1331,
+        433
+      ],
+      "sha256": "f753085725415b9d3ec9e58bbbb86a4ff772a0d610a5c6814e922d6c2895b1e2",
+      "original_caption_source": "Figure 4, PDF page 8; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    }
+  ]
+}
