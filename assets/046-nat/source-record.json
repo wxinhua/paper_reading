@@ -1,0 +1,61 @@
+{
+  "paper_id": "046",
+  "title": "NAT: Scaling Causal Neural Action Tokenizers Across Embodiments",
+  "arxiv_id": "2611.28873",
+  "version": "arXiv:2611.28873v1, 2026-11-21",
+  "read_on": "2026-12-07",
+  "source_document": "https://arxiv.org/abs/2611.28873v1",
+  "source_url": "https://arxiv.org/pdf/2611.28873v1",
+  "sha256": "357b383ccbf57d1c7d310698608ec4c2e391181f527205e988cac66cdbae8cdc",
+  "pages": 13,
+  "bytes": 2386938,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2611.28873v1"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2611.28873v1"
+    },
+    {
+      "role": "project",
+      "url": "https://www.ahadjawaid.com/nat"
+    },
+    {
+      "role": "code",
+      "url": "https://github.com/ahadjawaid/nat"
+    },
+    {
+      "role": "package",
+      "url": "https://pypi.org/project/nat-tokenizer/"
+    },
+    {
+      "role": "tokenizer_weights",
+      "url": "https://huggingface.co/ahad-j/nat-tokenizer-h32-l4-c6400"
+    },
+    {
+      "role": "vla_weights",
+      "url": "https://huggingface.co/ahad-j/nat-vla-450m"
+    },
+    {
+      "role": "lerobot",
+      "url": "https://huggingface.co/docs/lerobot/main/nat_vla"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-07",
+    "value": "Author repository and tokenizer weights (MIT), NAT VLA weights, and LeRobot integration are publicly listed. Full training corpus contains proprietary subsets. No model execution or independent reproduction."
+  },
+  "evidence_boundaries": [
+    "Tokenizer zero-shot excludes Franka Panda and Sawyer in the main comparison. Downstream policies train on benchmark demonstrations. Architecture ablations IV and XIII use a corpus that includes the evaluation robots.",
+    "Table I standard NAT uses 28 tokens per 32-step group; Table V universal NAT uses 14.",
+    "The coarsest FSQ scale can use later actions in offline encoding. Appending future generated tokens does not revise an already decoded prefix.",
+    "The released streaming API is for a single group of at most seven action dimensions.",
+    "Human-only applies to tokenizer training, while the downstream policy has robot supervision.",
+    "Flow-head comparisons also differ in training stages and learning rates. Larger models in latency analysis were not trained with NAT.",
+    "Hardware evidence covers four Trossen AI Solo tasks with 10 trials per policy per task. Existing Trossen data are represented in the tokenizer corpus."
+  ],
+  "author_code_executed": false
+}

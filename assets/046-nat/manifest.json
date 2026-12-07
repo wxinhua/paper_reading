@@ -1,0 +1,221 @@
+{
+  "paper_id": "046",
+  "title": "NAT: Scaling Causal Neural Action Tokenizers Across Embodiments",
+  "source_document": "https://arxiv.org/abs/2611.28873v1",
+  "source_url": "https://arxiv.org/pdf/2611.28873v1",
+  "source_version": "arXiv:2611.28873v1, 2026-11-21",
+  "source_sha256": "357b383ccbf57d1c7d310698608ec4c2e391181f527205e988cac66cdbae8cdc",
+  "source_pages": 13,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-07",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Ahad Jawaid, Alexander Swerdlow, Yu Xiang",
+    "paper": "https://arxiv.org/abs/2611.28873v1",
+    "publication_license_record": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "architecture",
+      "pdf_page": 3,
+      "file": "fig-01-architecture.png",
+      "crop_normalized": [
+        0.07352941176470588,
+        0.06944444444444445,
+        0.9264705882352942,
+        0.351010101010101
+      ],
+      "crop_pdf_points": [
+        45,
+        55,
+        567,
+        278
+      ],
+      "crop_pixels": [
+        125,
+        153,
+        1575,
+        772
+      ],
+      "dpi": 200,
+      "size_px": [
+        1450,
+        619
+      ],
+      "sha256": "0b71b037c177693f06e1088506475e0d866eb0f5b15391a4d66d77d004320bcb",
+      "original_caption_source": "Figure 1, PDF page 3; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "action-groups",
+      "pdf_page": 4,
+      "file": "fig-02-action-groups.png",
+      "crop_normalized": [
+        0.07352941176470588,
+        0.06818181818181818,
+        0.4950980392156863,
+        0.3055555555555556
+      ],
+      "crop_pdf_points": [
+        45,
+        54,
+        303,
+        242
+      ],
+      "crop_pixels": [
+        125,
+        150,
+        842,
+        672
+      ],
+      "dpi": 200,
+      "size_px": [
+        717,
+        522
+      ],
+      "sha256": "c95bbc65d7f401d808fa6ce3a0662b3a2b5a99d5a996ec74690a50cdda802311",
+      "original_caption_source": "Figure 2, PDF page 4; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "real-time-chunking",
+      "pdf_page": 4,
+      "file": "fig-03-real-time-chunking.png",
+      "crop_normalized": [
+        0.5032679738562091,
+        0.06818181818181818,
+        0.9264705882352942,
+        0.24621212121212122
+      ],
+      "crop_pdf_points": [
+        308,
+        54,
+        567,
+        195
+      ],
+      "crop_pixels": [
+        856,
+        150,
+        1575,
+        542
+      ],
+      "dpi": 200,
+      "size_px": [
+        719,
+        392
+      ],
+      "sha256": "48b6e1ad274bcc80f9fc332b843aa8a3f8c29772f15e3fda5a04e6397e493c99",
+      "original_caption_source": "Figure 3, PDF page 4; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "action-corpus",
+      "pdf_page": 5,
+      "file": "fig-04-action-corpus.png",
+      "crop_normalized": [
+        0.07352941176470588,
+        0.24494949494949494,
+        0.4950980392156863,
+        0.5088383838383839
+      ],
+      "crop_pdf_points": [
+        45,
+        194,
+        303,
+        403
+      ],
+      "crop_pixels": [
+        125,
+        539,
+        842,
+        1119
+      ],
+      "dpi": 200,
+      "size_px": [
+        717,
+        580
+      ],
+      "sha256": "fecfcfd212a6339e78c972161285dfa7386ddca4bb5a4dabba5fd04e7ec13392",
+      "original_caption_source": "Figure 4, PDF page 5; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "scaling",
+      "pdf_page": 5,
+      "file": "fig-05-scaling.png",
+      "crop_normalized": [
+        0.5032679738562091,
+        0.24494949494949494,
+        0.9264705882352942,
+        0.4621212121212121
+      ],
+      "crop_pdf_points": [
+        308,
+        194,
+        567,
+        366
+      ],
+      "crop_pixels": [
+        856,
+        539,
+        1575,
+        1017
+      ],
+      "dpi": 200,
+      "size_px": [
+        719,
+        478
+      ],
+      "sha256": "2eb2f918c467f11a0fbc87d9f3d0f844e443c14e89d2bfca6b49ae1f350abe45",
+      "original_caption_source": "Figure 5, PDF page 5; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "real-robot",
+      "pdf_page": 6,
+      "file": "fig-06-real-robot.png",
+      "crop_normalized": [
+        0.5032679738562091,
+        0.26136363636363635,
+        0.9264705882352942,
+        0.44065656565656564
+      ],
+      "crop_pdf_points": [
+        308,
+        207,
+        567,
+        349
+      ],
+      "crop_pixels": [
+        856,
+        575,
+        1575,
+        969
+      ],
+      "dpi": 200,
+      "size_px": [
+        719,
+        394
+      ],
+      "sha256": "e16fb3bd28e4676fa1693c3147ad672420ea15ef5f4c35904c47c6eecba1a5b8",
+      "original_caption_source": "Figure 6, PDF page 6; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    }
+  ]
+}

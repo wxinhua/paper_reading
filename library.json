@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-07",
   "papers": [
     {
       "id": "001",
@@ -6102,6 +6102,90 @@
       "code_status": {
         "checked_on": "2026-12-02",
         "value": "Official repository documents Action and Language code, including streaming and the bounded-lookahead decoder. Equivalent Vision release assets are not listed in that repository. Models were not run."
+      }
+    },
+    {
+      "id": "046",
+      "short_title": "NAT",
+      "title": "NAT: Scaling Causal Neural Action Tokenizers Across Embodiments",
+      "arxiv_id": "2611.28873",
+      "version": "arXiv:2611.28873v1, 2026-11-21",
+      "submitted_on": "2026-11-21",
+      "read_on": "2026-12-07",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "brain-models",
+      "classification_reason": "收录为 VLA 动作表示相关方法，论文的任务成功率主要来自机械臂操作。",
+      "note_path": "papers/046-nat.md",
+      "reader_path": "nat.html",
+      "library_summary": "32 步动作每 7 维压成 14 个按时间排列的 token，首 4 个可解码并执行前 8 步。NAT VLA 四套仿真基准均值 61.4%，FAST+ 为 37.4%。真机证据来自机械臂。",
+      "platform": "LFM2-VL-450M; Trossen AI Solo; LIBERO; Meta-World; RoboMimic; RoboCasa",
+      "evidence": "sim-and-real",
+      "tags": [
+        "VLA",
+        "action-tokenization",
+        "FSQ",
+        "autoregressive",
+        "streaming",
+        "cross-embodiment",
+        "human-hand-data"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2611.28873v1",
+        "full_text": "https://arxiv.org/html/2611.28873v1",
+        "project": "https://www.ahadjawaid.com/nat",
+        "code": "https://github.com/ahadjawaid/nat",
+        "package": "https://pypi.org/project/nat-tokenizer/",
+        "tokenizer_weights": "https://huggingface.co/ahad-j/nat-tokenizer-h32-l4-c6400",
+        "vla_weights": "https://huggingface.co/ahad-j/nat-vla-450m",
+        "lerobot": "https://huggingface.co/docs/lerobot/main/nat_vla",
+        "pages": 13,
+        "sha256": "357b383ccbf57d1c7d310698608ec4c2e391181f527205e988cac66cdbae8cdc",
+        "source_record": "assets/046-nat/source-record.json"
+      },
+      "figures_manifest": "assets/046-nat/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "architecture",
+          "page": 3,
+          "path": "assets/046-nat/fig-01-architecture.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "action-groups",
+          "page": 4,
+          "path": "assets/046-nat/fig-02-action-groups.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "real-time-chunking",
+          "page": 4,
+          "path": "assets/046-nat/fig-03-real-time-chunking.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "action-corpus",
+          "page": 5,
+          "path": "assets/046-nat/fig-04-action-corpus.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "scaling",
+          "page": 5,
+          "path": "assets/046-nat/fig-05-scaling.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "real-robot",
+          "page": 6,
+          "path": "assets/046-nat/fig-06-real-robot.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-07",
+        "value": "Author repository and tokenizer weights (MIT), NAT VLA weights, and LeRobot integration are publicly listed. Full training corpus contains proprietary subsets. No model execution or independent reproduction."
       }
     }
   ],
