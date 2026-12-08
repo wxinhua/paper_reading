@@ -1,0 +1,40 @@
+{
+  "paper_id": "050",
+  "title": "EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models",
+  "arxiv_id": "2610.33685",
+  "version": "arXiv:2610.33685v1, 2026-10-24",
+  "read_on": "2026-12-08",
+  "source_document": "https://arxiv.org/abs/2610.33685v1",
+  "source_url": "https://arxiv.org/pdf/2610.33685v1",
+  "sha256": "e07d821b971f8fe1f8903a4b67ac071b9a39f9bd1c74a5651fcccad9ab5846e7",
+  "pages": 9,
+  "bytes": 4135465,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2610.33685v1"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2610.33685v1"
+    },
+    {
+      "role": "author_page",
+      "url": "https://andyen512.github.io/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-08",
+    "value": "The first author homepage links the paper. Public EXE implementation and model weights were not verified. No reproduction was performed."
+  },
+  "evidence_boundaries": [
+    "Stage 1 tokenizer input is a labeled action chunk. Shared inputs are egocentric 3D wrist and end-effector positions.",
+    "Stages 1 and 2 use both human and robot data. Stage 3 uses downstream robot demonstrations and only continuous actions.",
+    "Bridge Features are VLM hidden states at action placeholders, used to condition the continuous action expert.",
+    "Table II reports EXEbase at 66.8%. Table V starts the component ablation at 73.2%, also called EXEbase in the narrative. We use within-table comparisons.",
+    "Table IV labels the ratio Ego:Robot, while the narrative describes the non-balanced settings as robot-heavy.",
+    "Physical experiments test one bimanual sweeping task, ten trials per policy per condition, after 2,450 target-task teleoperation demonstrations."
+  ],
+  "author_code_executed": false
+}

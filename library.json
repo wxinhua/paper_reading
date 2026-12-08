@@ -6455,6 +6455,74 @@
         "checked_on": "2026-12-08",
         "value": "Official project page has a paper link, method figures and demonstration videos. Code, PhysDex weights and the 1,500-hour training corpus download were not verified."
       }
+    },
+    {
+      "id": "050",
+      "short_title": "EXE",
+      "title": "EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models",
+      "arxiv_id": "2610.33685",
+      "version": "arXiv:2610.33685v1, 2026-10-24",
+      "submitted_on": "2026-10-24",
+      "read_on": "2026-12-08",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "brain-models",
+      "related_subcategories": [
+        "data-and-evaluation"
+      ],
+      "classification_reason": "主要贡献是面向 VLA 主干预训练的跨构型共享动作表示与连续动作专家的连接方式。",
+      "note_path": "papers/050-exe.md",
+      "reader_path": "exe.html",
+      "library_summary": "用共享码本编码人腕和机器人末端位置，旋转和关节走各自码本。VLM 用离散码预训练，再用占位符隐藏向量引导连续动作专家。RoboTwin 66.8%→76.2%，RoboCasa GR1 52.0%→56.6%。",
+      "platform": "EgoLive; Florence-2-large; X-VLA; RoboTwin 2.0; RoboCasa GR1; AgileX Piper",
+      "evidence": "sim-and-real",
+      "tags": [
+        "egocentric-video",
+        "cross-embodiment",
+        "latent-action",
+        "VQ",
+        "VLA-pretraining"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2610.33685v1",
+        "full_text": "https://arxiv.org/html/2610.33685v1",
+        "author_page": "https://andyen512.github.io/",
+        "pages": 9,
+        "sha256": "e07d821b971f8fe1f8903a4b67ac071b9a39f9bd1c74a5651fcccad9ab5846e7",
+        "source_record": "assets/050-exe/source-record.json"
+      },
+      "figures_manifest": "assets/050-exe/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "factorized-tokenizer",
+          "page": 3,
+          "path": "assets/050-exe/fig-01-factorized-tokenizer.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "pipeline",
+          "page": 4,
+          "path": "assets/050-exe/fig-02-pipeline.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "token-analysis",
+          "page": 6,
+          "path": "assets/050-exe/fig-03-token-analysis.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "real-robot",
+          "page": 7,
+          "path": "assets/050-exe/fig-04-real-robot.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-08",
+        "value": "The first author homepage links the paper. Public EXE implementation and model weights were not verified. No reproduction was performed."
+      }
     }
   ],
   "batches": [

@@ -1,0 +1,155 @@
+{
+  "paper_id": "050",
+  "title": "EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models",
+  "source_document": "https://arxiv.org/abs/2610.33685v1",
+  "source_url": "https://arxiv.org/pdf/2610.33685v1",
+  "source_version": "arXiv:2610.33685v1, 2026-10-24",
+  "source_sha256": "e07d821b971f8fe1f8903a4b67ac071b9a39f9bd1c74a5651fcccad9ab5846e7",
+  "source_pages": 9,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-08",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Qingyuan Cai, Bo Zhang, Yongzhen Huang, Jianyu Chen",
+    "paper": "https://arxiv.org/abs/2610.33685v1",
+    "publication_license_record": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "factorized-tokenizer",
+      "pdf_page": 3,
+      "file": "fig-01-factorized-tokenizer.png",
+      "crop_normalized": [
+        0.08144796380090498,
+        0.05874125874125874,
+        0.49230769230769234,
+        0.3146853146853147
+      ],
+      "crop_pdf_points": [
+        49.84615384615385,
+        46.52307692307692,
+        301.2923076923077,
+        249.23076923076923
+      ],
+      "crop_pixels": [
+        138,
+        129,
+        837,
+        692
+      ],
+      "dpi": 200,
+      "size_px": [
+        699,
+        563
+      ],
+      "sha256": "676b61fc4847bff93887a02ac74f13ef2abd7a9473f9439cf6f506445037eb07",
+      "original_caption_source": "Figure 1, PDF page 3; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "pipeline",
+      "pdf_page": 4,
+      "file": "fig-02-pipeline.png",
+      "crop_normalized": [
+        0.08144796380090498,
+        0.055944055944055944,
+        0.49230769230769234,
+        0.3020979020979021
+      ],
+      "crop_pdf_points": [
+        49.84615384615385,
+        44.30769230769231,
+        301.2923076923077,
+        239.26153846153846
+      ],
+      "crop_pixels": [
+        138,
+        123,
+        837,
+        665
+      ],
+      "dpi": 200,
+      "size_px": [
+        699,
+        542
+      ],
+      "sha256": "8cfcbcb6770ad6393b4cf786de4a672d820f587fa65fc7ffa51f11c77378e308",
+      "original_caption_source": "Figure 2, PDF page 4; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "token-analysis",
+      "pdf_page": 6,
+      "file": "fig-03-token-analysis.png",
+      "crop_normalized": [
+        0.07963800904977375,
+        0.06013986013986014,
+        0.9176470588235295,
+        0.44755244755244755
+      ],
+      "crop_pdf_points": [
+        48.738461538461536,
+        47.63076923076923,
+        561.6,
+        354.46153846153845
+      ],
+      "crop_pixels": [
+        135,
+        132,
+        1560,
+        985
+      ],
+      "dpi": 200,
+      "size_px": [
+        1425,
+        853
+      ],
+      "sha256": "da60f0635df69d39f2a5522628658450124643f578d5d925e14c80a166fdb9e7",
+      "original_caption_source": "Figure 3, PDF page 6; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "real-robot",
+      "pdf_page": 7,
+      "file": "fig-04-real-robot.png",
+      "crop_normalized": [
+        0.08144796380090498,
+        0.2055944055944056,
+        0.4941176470588235,
+        0.3888111888111888
+      ],
+      "crop_pdf_points": [
+        49.84615384615385,
+        162.83076923076922,
+        302.4,
+        307.9384615384615
+      ],
+      "crop_pixels": [
+        138,
+        452,
+        840,
+        855
+      ],
+      "dpi": 200,
+      "size_px": [
+        702,
+        403
+      ],
+      "sha256": "ba6f99496607c2e555779ced5ecc0f861c3af718f3b052cac1d71fedd8a4df43",
+      "original_caption_source": "Figure 4, PDF page 7; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    }
+  ]
+}
