@@ -1,0 +1,220 @@
+{
+  "paper_id": "048",
+  "title": "FASTer: Toward Efficient Autoregressive Vision Language Action Modeling via Neural Action Tokenization",
+  "source_document": "https://openreview.net/pdf?id=k6nTUFoqeT",
+  "source_url": "https://api2.openreview.net/notes/attachment?id=k6nTUFoqeT&name=pdf",
+  "source_version": "ICLR 2026 camera-ready (OpenReview k6nTUFoqeT)",
+  "source_sha256": "c15fea59339b00893ce6a9c87e4388ccaeb8c01ba4c25daa400b710d204b4176",
+  "source_pages": 23,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-08",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Yicheng Liu, Shiduo Zhang, Zibin Dong, Baijun Ye et al.",
+    "paper": "https://openreview.net/pdf?id=k6nTUFoqeT",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.2991202346041056,
+        0.8292220113851992,
+        0.6363636363636364
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        236.90322580645162,
+        507.48387096774195,
+        504.0
+      ],
+      "crop_pixels": [
+        290,
+        658,
+        1410,
+        1400
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        742
+      ],
+      "sha256": "325674a7b1525ae4cc1555b74f1a3097a56d9155aed56b87627ffc98c3773898",
+      "original_caption_source": "Figure 1, PDF page 1; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "tokenizer",
+      "pdf_page": 4,
+      "file": "fig-02-tokenizer.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.0967741935483871,
+        0.8292220113851992,
+        0.3328445747800587
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        76.64516129032258,
+        507.48387096774195,
+        263.61290322580646
+      ],
+      "crop_pixels": [
+        290,
+        213,
+        1410,
+        732
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        519
+      ],
+      "sha256": "86c50eeb101951a0e1b738281276d7e2703a3a3c13e7379486d0a65ddb1a9d4f",
+      "original_caption_source": "Figure 2, PDF page 4; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "bar-architecture",
+      "pdf_page": 6,
+      "file": "fig-03-bar-architecture.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.09530791788856305,
+        0.8292220113851992,
+        0.3651026392961877
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        75.48387096774194,
+        507.48387096774195,
+        289.16129032258067
+      ],
+      "crop_pixels": [
+        290,
+        210,
+        1410,
+        803
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        593
+      ],
+      "sha256": "1efd1040738bd1c97e17d5e6408045135824ffe6bb45793c4bfc408613661c2b",
+      "original_caption_source": "Figure 3, PDF page 6; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "policy-evaluation",
+      "pdf_page": 7,
+      "file": "fig-04-policy-evaluation.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.3196480938416422,
+        0.8292220113851992,
+        0.5087976539589443
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        253.16129032258064,
+        507.48387096774195,
+        402.96774193548384
+      ],
+      "crop_pixels": [
+        290,
+        703,
+        1410,
+        1119
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        416
+      ],
+      "sha256": "c715ce7a8cf3910dadc02f82f71d8763e0799cecca81d517f07d56146527751a",
+      "original_caption_source": "Figure 4, PDF page 7; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "compression-fidelity",
+      "pdf_page": 8,
+      "file": "fig-06-compression-fidelity.png",
+      "crop_normalized": [
+        0.5028462998102466,
+        0.10117302052785923,
+        0.8292220113851992,
+        0.3225806451612903
+      ],
+      "crop_pdf_points": [
+        307.741935483871,
+        80.12903225806451,
+        507.48387096774195,
+        255.48387096774192
+      ],
+      "crop_pixels": [
+        855,
+        223,
+        1410,
+        710
+      ],
+      "dpi": 200,
+      "size_px": [
+        555,
+        487
+      ],
+      "sha256": "16001481e0822a17e5bb50b1d075ae258c68d5a50f843dba73de0f2d2cf10610",
+      "original_caption_source": "Figure 6, PDF page 8; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 15",
+      "role": "task-rollouts",
+      "pdf_page": 23,
+      "file": "fig-15-task-rollouts.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.31378299120234604,
+        0.8292220113851992,
+        0.7052785923753666
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        248.51612903225808,
+        507.48387096774195,
+        558.5806451612904
+      ],
+      "crop_pixels": [
+        290,
+        690,
+        1410,
+        1552
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        862
+      ],
+      "sha256": "d18bc13e9096a6aa05079fa5093b9c7ee80151bb0862fd689a315063a5f78bc2",
+      "original_caption_source": "Figure 15, PDF page 23; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    }
+  ]
+}

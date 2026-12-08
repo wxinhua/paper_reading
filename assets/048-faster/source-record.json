@@ -1,0 +1,45 @@
+{
+  "paper_id": "048",
+  "title": "FASTer: Toward Efficient Autoregressive Vision Language Action Modeling via Neural Action Tokenization",
+  "arxiv_id": "2512.04952",
+  "version": "ICLR 2026 camera-ready (OpenReview k6nTUFoqeT)",
+  "venue": "ICLR 2026",
+  "read_on": "2026-12-08",
+  "source_document": "https://openreview.net/pdf?id=k6nTUFoqeT",
+  "source_url": "https://api2.openreview.net/notes/attachment?id=k6nTUFoqeT&name=pdf",
+  "sha256": "c15fea59339b00893ce6a9c87e4388ccaeb8c01ba4c25daa400b710d204b4176",
+  "pages": 23,
+  "bytes": 16699183,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://openreview.net/pdf?id=k6nTUFoqeT"
+    },
+    {
+      "role": "conference",
+      "url": "https://iclr.cc/virtual/2026/poster/10007824"
+    },
+    {
+      "role": "preprint",
+      "url": "https://arxiv.org/abs/2512.04952v2"
+    },
+    {
+      "role": "author_page",
+      "url": "https://shiduo-zhang.github.io/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-08",
+    "value": "The code repository linked by the author homepage returns HTTP 404 anonymously. Public weights and runnable implementation were not verified."
+  },
+  "evidence_boundaries": [
+    "The action expert predicts discrete RVQ codes. The VQ decoder reconstructs continuous action chunks.",
+    "Block-wise decoding is coarse-to-fine and evaluated on complete chunks, not NAT-style action-prefix streaming.",
+    "LIBERO and Simpler-Bridge success rates are simulation metrics. Figure 4 real-world tasks report task progress.",
+    "Table 5 latency is a shared-PaliGemma comparison on RTX 5090. WBC is 21 DoF by 32 steps on the R1Lite.",
+    "Appendix A.2 prose and Table 4 disagree on WBC BAR block size. Measured 12 forwards and latency use Table 2.",
+    "The author homepage points to https://github.com/Mrmoore98/AR-VLA, which returned HTTP 404 during verification."
+  ],
+  "author_code_executed": false
+}

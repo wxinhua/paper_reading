@@ -6276,6 +6276,85 @@
         "checked_on": "2026-12-08",
         "value": "Official project page shows demonstrations and marks code and HHI data as coming soon. No reproduction was performed."
       }
+    },
+    {
+      "id": "048",
+      "short_title": "FASTer",
+      "title": "FASTer: Toward Efficient Autoregressive Vision Language Action Modeling via Neural Action Tokenization",
+      "arxiv_id": "2512.04952",
+      "version": "ICLR 2026 camera-ready (OpenReview k6nTUFoqeT)",
+      "venue": "ICLR 2026",
+      "submitted_on": "2025-12-04",
+      "read_on": "2026-12-08",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "brain-models",
+      "classification_reason": "主要贡献是动作 tokenizer 与块级自回归 VLA，另覆盖轮式双臂全身操作。",
+      "note_path": "papers/048-faster.md",
+      "reader_path": "faster.html",
+      "library_summary": "把时间 × 动作维矩阵用语义切块和 RVQ 压缩，VLA 块间自回归、块内并行。LIBERO 21 个 token 分 3 轮预测，成功率 97.9%，整块推理 112 ms；R1Lite 全身配置 237 ms。",
+      "platform": "PaliGemma; Franka; XArm; Widow250s; Galaxea R1 and R1Lite",
+      "evidence": "sim-and-real",
+      "tags": [
+        "VLA",
+        "action-tokenization",
+        "RVQ",
+        "block-wise-autoregression",
+        "whole-body-manipulation"
+      ],
+      "sources": {
+        "paper": "https://openreview.net/pdf?id=k6nTUFoqeT",
+        "conference": "https://iclr.cc/virtual/2026/poster/10007824",
+        "preprint": "https://arxiv.org/abs/2512.04952v2",
+        "author_page": "https://shiduo-zhang.github.io/",
+        "pages": 23,
+        "sha256": "c15fea59339b00893ce6a9c87e4388ccaeb8c01ba4c25daa400b710d204b4176",
+        "source_record": "assets/048-faster/source-record.json"
+      },
+      "figures_manifest": "assets/048-faster/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/048-faster/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "tokenizer",
+          "page": 4,
+          "path": "assets/048-faster/fig-02-tokenizer.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "bar-architecture",
+          "page": 6,
+          "path": "assets/048-faster/fig-03-bar-architecture.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "policy-evaluation",
+          "page": 7,
+          "path": "assets/048-faster/fig-04-policy-evaluation.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "compression-fidelity",
+          "page": 8,
+          "path": "assets/048-faster/fig-06-compression-fidelity.png"
+        },
+        {
+          "figure": "Figure 15",
+          "role": "task-rollouts",
+          "page": 23,
+          "path": "assets/048-faster/fig-15-task-rollouts.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-08",
+        "value": "The code repository linked by the author homepage returns HTTP 404 anonymously. Public weights and runnable implementation were not verified."
+      }
     }
   ],
   "batches": [
