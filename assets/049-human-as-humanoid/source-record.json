@@ -1,0 +1,40 @@
+{
+  "paper_id": "049",
+  "title": "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments",
+  "arxiv_id": "2606.32009",
+  "version": "arXiv:2606.32009v1, 2026-06-30",
+  "read_on": "2026-12-08",
+  "source_document": "https://arxiv.org/abs/2606.32009v1",
+  "source_url": "https://arxiv.org/pdf/2606.32009v1",
+  "sha256": "87c84dc8dceaec224af34856a9a9cd9e029863779e0b39405a7d955d8f302b0b",
+  "pages": 20,
+  "bytes": 33886814,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2606.32009v1"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2606.32009v1"
+    },
+    {
+      "role": "project",
+      "url": "https://zgc-embodyai.github.io/Human-as-Humanoid/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-08",
+    "value": "Official project page has a paper link, method figures and demonstration videos. Code, PhysDex weights and the 1,500-hour training corpus download were not verified."
+  },
+  "evidence_boundaries": [
+    "Ego streams are policy observations. Synchronized external RGB provides motion evidence; generated actions target the PrimeU upper-body joint interface.",
+    "The 4.8–7.2x result measures raw demonstration throughput under a representative capture comparison.",
+    "Table 3 is a tokenizer reconstruction diagnostic on held-out real PrimeU actions. The control policy uses flow matching.",
+    "Figure 1 caption lists cap twisting among zero-shot examples; Section 6.5 classifies bottle-cap loosening as robot-assisted and cup stacking as human-only. The reading follows Section 6.5.",
+    "Figure 9 reports stage-final composite scores over 10 trials per task, distinct from final-only success rates.",
+    "The zero-shot condition excludes target-task robot demonstrations during adaptation, while retaining target-task human demonstration supervision and PrimeU-specific modeling."
+  ],
+  "author_code_executed": false
+}

@@ -6355,6 +6355,106 @@
         "checked_on": "2026-12-08",
         "value": "The code repository linked by the author homepage returns HTTP 404 anonymously. Public weights and runnable implementation were not verified."
       }
+    },
+    {
+      "id": "049",
+      "short_title": "Human-as-Humanoid",
+      "title": "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments",
+      "arxiv_id": "2606.32009",
+      "version": "arXiv:2606.32009v1, 2026-06-30",
+      "submitted_on": "2026-06-30",
+      "read_on": "2026-12-08",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "data-and-evaluation",
+      "related_subcategories": [
+        "brain-models",
+        "motion-control"
+      ],
+      "classification_reason": "核心贡献是同步 ego–exo 人体示范到可训练的机器人关节动作配对，另实现 PhysDex 策略及上下游对齐。",
+      "note_path": "papers/049-human-as-humanoid.md",
+      "reader_path": "human-as-humanoid.html",
+      "library_summary": "Ego 供策略图像，exo 恢复上半身和手，分阶段 IK 转成 PrimeU 60 维关节监督。PhysDex 用腕部与指尖 FK 约束；四项任务仅用目标任务人类示范后训练并部署真机。",
+      "platform": "PrimeU; Wuji dexterous hands; PhysBrain; PhysDex",
+      "evidence": "sim-and-real",
+      "tags": [
+        "ego-exo-video",
+        "human-data",
+        "motion-recovery",
+        "dexterous-manipulation",
+        "inverse-kinematics",
+        "VLA"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2606.32009v1",
+        "full_text": "https://arxiv.org/html/2606.32009v1",
+        "project": "https://zgc-embodyai.github.io/Human-as-Humanoid/",
+        "pages": 20,
+        "sha256": "87c84dc8dceaec224af34856a9a9cd9e029863779e0b39405a7d955d8f302b0b",
+        "source_record": "assets/049-human-as-humanoid/source-record.json"
+      },
+      "figures_manifest": "assets/049-human-as-humanoid/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 3,
+          "path": "assets/049-human-as-humanoid/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "primeu",
+          "page": 5,
+          "path": "assets/049-human-as-humanoid/fig-02-primeu.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "method",
+          "page": 8,
+          "path": "assets/049-human-as-humanoid/fig-03-method.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "capture",
+          "page": 11,
+          "path": "assets/049-human-as-humanoid/fig-04-capture.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "motion-recovery",
+          "page": 12,
+          "path": "assets/049-human-as-humanoid/fig-05-motion-recovery.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "retarget-replay",
+          "page": 13,
+          "path": "assets/049-human-as-humanoid/fig-06-retarget-replay.png"
+        },
+        {
+          "figure": "Figure 7",
+          "role": "fk-training",
+          "page": 14,
+          "path": "assets/049-human-as-humanoid/fig-07-fk-training.png"
+        },
+        {
+          "figure": "Figure 8",
+          "role": "robot-rollouts",
+          "page": 16,
+          "path": "assets/049-human-as-humanoid/fig-08-robot-rollouts.png"
+        },
+        {
+          "figure": "Figure 9",
+          "role": "deployment-scores",
+          "page": 17,
+          "path": "assets/049-human-as-humanoid/fig-09-deployment-scores.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-08",
+        "value": "Official project page has a paper link, method figures and demonstration videos. Code, PhysDex weights and the 1,500-hour training corpus download were not verified."
+      }
     }
   ],
   "batches": [

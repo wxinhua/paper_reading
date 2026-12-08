@@ -4,15 +4,15 @@
 
 **[在线阅读目录](https://wxinhua.github.io/paper_reading/)** · [统一笔记模板](template.md) · [维护说明](CONTRIBUTING.md)
 
-当前共 **48 篇**，保存 **166 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
+当前共 **49 篇**，保存 **175 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
 
 ## 分类
 
-**Wholebody Intelligence · 43 篇**
+**Wholebody Intelligence · 44 篇**
 
 - [大脑模型与任务策略 · 26 篇](https://wxinhua.github.io/paper_reading/#subcategory-brain-models)：VLA / VAM / WAM、视觉任务策略、文字动作生成、世界模型与高层规划。
 - [运动控制与重定向 · 6 篇](https://wxinhua.github.io/paper_reading/#subcategory-motion-control)：GMT / WBC 类全身跟踪、关节控制、重定向 / IK 与部署时参考运动复用。
-- [数据、基准与综述 · 11 篇](https://wxinhua.github.io/paper_reading/#subcategory-data-and-evaluation)：示范对齐与生成、仿真基础设施、评测与综述。
+- [数据、基准与综述 · 12 篇](https://wxinhua.github.io/paper_reading/#subcategory-data-and-evaluation)：示范对齐与生成、仿真基础设施、评测与综述。
 
 每篇按主要贡献确定一个主子类，跨模块工作标注关联方向，篇数不重复计算。分类是笔记库的组织判断。TextOp 属于文字动作生成；VIRAL、FetchMan 属于视觉任务策略，这个分组不把它们都称为基础 VLA。
 
@@ -80,6 +80,7 @@
 - 046 · [NAT · 跨机器人动作 token 与流式执行](papers/046-nat.md)
 - 047 · [Social Humanoid · 实时人体动作预测与全身互动](papers/047-social-humanoid.md)
 - 048 · [FASTer · 残差动作量化与块级自回归](papers/048-faster.md)
+- 049 · [Human-as-Humanoid · 同步人类视频转标与 PrimeU 真机部署](papers/049-human-as-humanoid.md)
 
 ## 更新方式
 

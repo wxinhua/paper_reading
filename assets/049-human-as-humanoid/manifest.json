@@ -1,0 +1,320 @@
+{
+  "paper_id": "049",
+  "title": "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments",
+  "source_document": "https://arxiv.org/abs/2606.32009v1",
+  "source_url": "https://arxiv.org/pdf/2606.32009v1",
+  "source_version": "arXiv:2606.32009v1, 2026-06-30",
+  "source_sha256": "87c84dc8dceaec224af34856a9a9cd9e029863779e0b39405a7d955d8f302b0b",
+  "source_pages": 20,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-08",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Xiaopeng Lin, Ruoqi Yang, Shijie Lian et al.",
+    "paper": "https://arxiv.org/abs/2606.32009v1",
+    "publication_license_record": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 3,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.09530791788856305,
+        0.8918406072106261,
+        0.5762463343108504
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        75.48387096774194,
+        545.8064516129032,
+        456.38709677419354
+      ],
+      "crop_pixels": [
+        184,
+        210,
+        1516,
+        1268
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        1058
+      ],
+      "sha256": "355584101a3f5bf071d007f4951a12b8b08c44f56a9a1876911ce372355f1f96",
+      "original_caption_source": "Figure 1, PDF page 3; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "primeu",
+      "pdf_page": 5,
+      "file": "fig-02-primeu.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.0967741935483871,
+        0.8918406072106261,
+        0.41348973607038125
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        76.64516129032258,
+        545.8064516129032,
+        327.48387096774195
+      ],
+      "crop_pixels": [
+        184,
+        213,
+        1516,
+        910
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        697
+      ],
+      "sha256": "94deea527176843b5f269d639d24190660d795fd65717ae02de2bb46294e6504",
+      "original_caption_source": "Figure 2, PDF page 5; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "method",
+      "pdf_page": 8,
+      "file": "fig-03-method.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.10117302052785923,
+        0.8918406072106261,
+        0.5146627565982405
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        80.12903225806451,
+        545.8064516129032,
+        407.61290322580646
+      ],
+      "crop_pixels": [
+        184,
+        223,
+        1516,
+        1132
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        909
+      ],
+      "sha256": "5baaa9f1c4d0cd3683e6c0673adc43e83252813f12aef39389abf203f601f5ba",
+      "original_caption_source": "Figure 3, PDF page 8; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "capture",
+      "pdf_page": 11,
+      "file": "fig-04-capture.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.09090909090909091,
+        0.8918406072106261,
+        0.5
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        72.0,
+        545.8064516129032,
+        396.0
+      ],
+      "crop_pixels": [
+        184,
+        200,
+        1516,
+        1100
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        900
+      ],
+      "sha256": "84baa9b98d8325bb91488c717f932bcb0b9320c0bbd157027c320a270edae326",
+      "original_caption_source": "Figure 4, PDF page 11; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "motion-recovery",
+      "pdf_page": 12,
+      "file": "fig-05-motion-recovery.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.09237536656891494,
+        0.8918406072106261,
+        0.5835777126099707
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        73.16129032258064,
+        545.8064516129032,
+        462.19354838709677
+      ],
+      "crop_pixels": [
+        184,
+        203,
+        1516,
+        1284
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        1081
+      ],
+      "sha256": "a00bec338cdcf8748ea66d1a557e2dfeb2f16cb2832abecda8cdfab7a2e12243",
+      "original_caption_source": "Figure 5, PDF page 12; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "retarget-replay",
+      "pdf_page": 13,
+      "file": "fig-06-retarget-replay.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.093841642228739,
+        0.8918406072106261,
+        0.5029325513196481
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        74.3225806451613,
+        545.8064516129032,
+        398.3225806451613
+      ],
+      "crop_pixels": [
+        184,
+        206,
+        1516,
+        1106
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        900
+      ],
+      "sha256": "47644e34a8cede44c812a6f99de019a72a2dc92f5b1017a499229c65e16c92b0",
+      "original_caption_source": "Figure 6, PDF page 13; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 7",
+      "role": "fk-training",
+      "pdf_page": 14,
+      "file": "fig-07-fk-training.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.2932551319648094,
+        0.8918406072106261,
+        0.5586510263929618
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        232.25806451612902,
+        545.8064516129032,
+        442.4516129032258
+      ],
+      "crop_pixels": [
+        184,
+        645,
+        1516,
+        1229
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        584
+      ],
+      "sha256": "b2658c76bb0376a4577cc90675141128adfb5f14908f19bc082d5874b5ba3066",
+      "original_caption_source": "Figure 7, PDF page 14; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 8",
+      "role": "robot-rollouts",
+      "pdf_page": 16,
+      "file": "fig-08-robot-rollouts.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.1158357771260997,
+        0.8918406072106261,
+        0.9090909090909091
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        91.74193548387096,
+        545.8064516129032,
+        720.0
+      ],
+      "crop_pixels": [
+        184,
+        255,
+        1516,
+        2000
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        1745
+      ],
+      "sha256": "91d919d80c91181486a8c99aebdd2d587346e2e6c83b88fd04424588490a8313",
+      "original_caption_source": "Figure 8, PDF page 16; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 9",
+      "role": "deployment-scores",
+      "pdf_page": 17,
+      "file": "fig-09-deployment-scores.png",
+      "crop_normalized": [
+        0.10815939278937381,
+        0.093841642228739,
+        0.8918406072106261,
+        0.3328445747800587
+      ],
+      "crop_pdf_points": [
+        66.19354838709677,
+        74.3225806451613,
+        545.8064516129032,
+        263.61290322580646
+      ],
+      "crop_pixels": [
+        184,
+        206,
+        1516,
+        732
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        526
+      ],
+      "sha256": "32c9454d4cd7c0231f56ef4f0764e6928cc6e80ae56c4dad4311f1561316951d",
+      "original_caption_source": "Figure 9, PDF page 17; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    }
+  ]
+}
