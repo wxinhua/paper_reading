@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-08",
   "papers": [
     {
       "id": "001",
@@ -6186,6 +6186,95 @@
       "code_status": {
         "checked_on": "2026-12-07",
         "value": "Author repository and tokenizer weights (MIT), NAT VLA weights, and LeRobot integration are publicly listed. Full training corpus contains proprietary subsets. No model execution or independent reproduction."
+      }
+    },
+    {
+      "id": "047",
+      "short_title": "Social Humanoid",
+      "title": "Social Humanoid: Socially Responsive Human–Humanoid Interaction",
+      "arxiv_id": "2611.08407",
+      "version": "arXiv:2611.08407v1, 2026-11-05",
+      "venue": "CoRL 2026",
+      "submitted_on": "2026-11-05",
+      "read_on": "2026-12-08",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "brain-models",
+      "related_subcategories": [
+        "motion-control",
+        "data-and-evaluation"
+      ],
+      "classification_reason": "主要贡献是根据互动对象的运动实时生成可跟踪的人形全身回应，另提出接触感知重定向与训练基准。",
+      "note_path": "papers/047-social-humanoid.md",
+      "reader_path": "social-humanoid.html",
+      "library_summary": "从五套人–人动捕生成约 260 小时人–G1 互动对。用共享码本和 DFoT 从第三人称 RGB-D 重建的动作预测对方与 G1 回应，由 SONIC 跟踪。六类真机互动每类 30 次，击掌 27/30，其余 30/30。",
+      "platform": "Unitree G1; ZED 2i; Fast SAM 3D Body; DFoT; SONIC",
+      "evidence": "sim-and-real",
+      "tags": [
+        "human-robot-interaction",
+        "motion-generation",
+        "shared-codebook",
+        "retargeting",
+        "RGB-D",
+        "whole-body-control"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2611.08407v1",
+        "full_text": "https://arxiv.org/html/2611.08407v1",
+        "project": "https://von31.github.io/social-humanoid/",
+        "pages": 25,
+        "sha256": "ca3cfe3e1d840cd43cd86b4179a05b84e3b506872cd0720633814123832fcc19",
+        "source_record": "assets/047-social-humanoid/source-record.json"
+      },
+      "figures_manifest": "assets/047-social-humanoid/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/047-social-humanoid/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "architecture",
+          "page": 3,
+          "path": "assets/047-social-humanoid/fig-02-architecture.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "shared-codebook",
+          "page": 4,
+          "path": "assets/047-social-humanoid/fig-03-shared-codebook.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "adaptive-retargeting",
+          "page": 6,
+          "path": "assets/047-social-humanoid/fig-04-adaptive-retargeting.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "retargeting-results",
+          "page": 8,
+          "path": "assets/047-social-humanoid/fig-05-retargeting-results.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "real-robot",
+          "page": 9,
+          "path": "assets/047-social-humanoid/fig-06-real-robot.png"
+        },
+        {
+          "figure": "Figure 7",
+          "role": "shadow-teleoperation",
+          "page": 10,
+          "path": "assets/047-social-humanoid/fig-07-shadow-teleoperation.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-08",
+        "value": "Official project page shows demonstrations and marks code and HHI data as coming soon. No reproduction was performed."
       }
     }
   ],

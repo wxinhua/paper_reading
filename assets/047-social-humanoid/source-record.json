@@ -1,0 +1,41 @@
+{
+  "paper_id": "047",
+  "title": "Social Humanoid: Socially Responsive Human–Humanoid Interaction",
+  "arxiv_id": "2611.08407",
+  "version": "arXiv:2611.08407v1, 2026-11-05",
+  "venue": "CoRL 2026",
+  "read_on": "2026-12-08",
+  "source_document": "https://arxiv.org/abs/2611.08407v1",
+  "source_url": "https://arxiv.org/pdf/2611.08407v1",
+  "sha256": "ca3cfe3e1d840cd43cd86b4179a05b84e3b506872cd0720633814123832fcc19",
+  "pages": 25,
+  "bytes": 14151468,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2611.08407v1"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2611.08407v1"
+    },
+    {
+      "role": "project",
+      "url": "https://von31.github.io/social-humanoid/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-08",
+    "value": "Official project page shows demonstrations and marks code and HHI data as coming soon. No reproduction was performed."
+  },
+  "evidence_boundaries": [
+    "The 260 hours refer to retargeted human motion capture datasets, not newly recorded human–G1 interaction hours.",
+    "Live RGB-D uses a third-person fixed camera. The policy conditions on reconstructed human motion and robot history.",
+    "Shadow teleoperation is cross-decoding of an operator motion, separate from generated social responses.",
+    "Simulation counts trackability; hardware counts completing the interaction with an appropriate reaction and no fall or intervention, on four participants and six tested scenarios.",
+    "Table A.7 distinguishes low-latency and buffered execution settings.",
+    "No social-quality user study or force-regulated contact controller is reported."
+  ],
+  "author_code_executed": false
+}

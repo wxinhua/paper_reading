@@ -1,0 +1,254 @@
+{
+  "paper_id": "047",
+  "title": "Social Humanoid: Socially Responsive Human–Humanoid Interaction",
+  "source_document": "https://arxiv.org/abs/2611.08407v1",
+  "source_url": "https://arxiv.org/pdf/2611.08407v1",
+  "source_version": "arXiv:2611.08407v1, 2026-11-05",
+  "source_sha256": "ca3cfe3e1d840cd43cd86b4179a05b84e3b506872cd0720633814123832fcc19",
+  "source_pages": 25,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-08",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Vongani H. Maluleke, James Ni et al.",
+    "paper": "https://arxiv.org/abs/2611.08407v1",
+    "publication_license_record": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.20674486803519063,
+        0.8292220113851992,
+        0.5865102639296188
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        163.74193548387098,
+        507.48387096774195,
+        464.51612903225805
+      ],
+      "crop_pixels": [
+        290,
+        455,
+        1410,
+        1290
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        835
+      ],
+      "sha256": "f3744097b7b6fa668f8e8c41c01ed004cf1b2bd7e47641920080ba30465879d0",
+      "original_caption_source": "Figure 1, PDF page 1; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "architecture",
+      "pdf_page": 3,
+      "file": "fig-02-architecture.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.08504398826979473,
+        0.8292220113851992,
+        0.4384164222873901
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        67.35483870967742,
+        507.48387096774195,
+        347.2258064516129
+      ],
+      "crop_pixels": [
+        290,
+        187,
+        1410,
+        965
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        778
+      ],
+      "sha256": "f3018f363f484916d2c609a1166bf50b089555af2c227aaae369661412e795ae",
+      "original_caption_source": "Figure 2, PDF page 3; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "shared-codebook",
+      "pdf_page": 4,
+      "file": "fig-03-shared-codebook.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.08211143695014662,
+        0.8292220113851992,
+        0.30498533724340177
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        65.03225806451613,
+        507.48387096774195,
+        241.5483870967742
+      ],
+      "crop_pixels": [
+        290,
+        181,
+        1410,
+        671
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        490
+      ],
+      "sha256": "b8570f1a97ec92a7271547b9cb5e6b240dc28a0b657f51d69ea8766bb54666a1",
+      "original_caption_source": "Figure 3, PDF page 4; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "adaptive-retargeting",
+      "pdf_page": 6,
+      "file": "fig-04-adaptive-retargeting.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.08651026392961876,
+        0.8292220113851992,
+        0.2961876832844575
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        68.51612903225806,
+        507.48387096774195,
+        234.58064516129033
+      ],
+      "crop_pixels": [
+        290,
+        190,
+        1410,
+        652
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        462
+      ],
+      "sha256": "231640ca41f132782871be12d82695df2c2d734e0696db7914915f316ab86551",
+      "original_caption_source": "Figure 4, PDF page 6; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "retargeting-results",
+      "pdf_page": 8,
+      "file": "fig-05-retargeting-results.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.49560117302052786,
+        0.8292220113851992,
+        0.7903225806451613
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        392.51612903225805,
+        507.48387096774195,
+        625.9354838709677
+      ],
+      "crop_pixels": [
+        290,
+        1090,
+        1410,
+        1739
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        649
+      ],
+      "sha256": "c2f94c3147ff1a39d382a2f04b5c48a0fd322ee7b8b9e7f692c0026068782b2b",
+      "original_caption_source": "Figure 5, PDF page 8; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "real-robot",
+      "pdf_page": 9,
+      "file": "fig-06-real-robot.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.08357771260997067,
+        0.8292220113851992,
+        0.4413489736070381
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        66.19354838709677,
+        507.48387096774195,
+        349.5483870967742
+      ],
+      "crop_pixels": [
+        290,
+        184,
+        1410,
+        971
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        787
+      ],
+      "sha256": "f432f5f991ef4fa6ab1398576d9b6d906714bb453b450de8d2c0ef4cea95cb68",
+      "original_caption_source": "Figure 6, PDF page 9; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    },
+    {
+      "figure": "Figure 7",
+      "role": "shadow-teleoperation",
+      "pdf_page": 10,
+      "file": "fig-07-shadow-teleoperation.png",
+      "crop_normalized": [
+        0.17077798861480076,
+        0.08211143695014662,
+        0.8292220113851992,
+        0.3284457478005865
+      ],
+      "crop_pdf_points": [
+        104.51612903225806,
+        65.03225806451613,
+        507.48387096774195,
+        260.1290322580645
+      ],
+      "crop_pixels": [
+        290,
+        181,
+        1410,
+        723
+      ],
+      "dpi": 200,
+      "size_px": [
+        1120,
+        542
+      ],
+      "sha256": "a136e4b0772b1565ee8beea1634852aa8017a119c316b5f6092653c50546d2dc",
+      "original_caption_source": "Figure 7, PDF page 10; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "passed: original image and full caption"
+    }
+  ]
+}
