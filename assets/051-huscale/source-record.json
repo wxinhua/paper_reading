@@ -1,0 +1,48 @@
+{
+  "paper_id": "051",
+  "title": "HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA",
+  "arxiv_id": "2611.36260",
+  "version": "arXiv:2611.36260v1, 2026-11-26",
+  "read_on": "2026-12-09",
+  "source_document": "https://arxiv.org/abs/2611.36260v1",
+  "source_url": "https://arxiv.org/pdf/2611.36260v1",
+  "sha256": "31f77201d92d679f71e511c721493dcd4aea1aa4c73aa3b20353ffbed58af174",
+  "pages": 11,
+  "bytes": 26262894,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2611.36260v1"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2611.36260v1"
+    },
+    {
+      "role": "project",
+      "url": "https://guanyucai-sjtu.github.io/huscale-project-page/"
+    },
+    {
+      "role": "code",
+      "url": "https://github.com/GuanyuCai-SJTU/Huscale"
+    },
+    {
+      "role": "paper_license",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-09",
+    "value": "The official roadmap marks the calibration editor, six task recipes, tracker inference weights and MuJoCo collection, parallel collection, rendering and export as released. Generated datasets, KeypointVLA architecture and training, and deployment are still unchecked on that roadmap."
+  },
+  "evidence_boundaries": [
+    "No task-specific human motion demonstrations are used for collection. Calibrating a skill requires object-relative targets, phases, and success criteria.",
+    "Action labels are commanded keypoint poses and wrist/finger targets. Executed robot states and control traces are auxiliary records.",
+    "Action chunks contain 45 targets in a fixed camera XY/yaw frame. The policy is updated every 0.3 s, with a 15-step fixed prefix when valid.",
+    "Figures 6 and 7 compare historical GR00T checkpoints. Fig. 6 uses recorded training observations; Fig. 7 uses simulated rollouts and excludes ten GT-only outliers from its reported mean.",
+    "The aligned SONIC comparison is restricted to T1, T2, and T6 and compares execution interfaces that involve different control stacks.",
+    "The physical G1 study covers three tasks with ten deployment attempts per task. It uses 2,000 synthetic demonstrations per task, visual augmentation, and no real-robot demonstrations or real-data fine-tuning."
+  ],
+  "author_code_executed": false
+}

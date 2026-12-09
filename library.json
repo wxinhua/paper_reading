@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-09",
   "papers": [
     {
       "id": "001",
@@ -6522,6 +6522,90 @@
       "code_status": {
         "checked_on": "2026-12-08",
         "value": "The first author homepage links the paper. Public EXE implementation and model weights were not verified. No reproduction was performed."
+      }
+    },
+    {
+      "id": "051",
+      "short_title": "HuScale",
+      "title": "HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA",
+      "arxiv_id": "2611.36260",
+      "version": "arXiv:2611.36260v1, 2026-11-26",
+      "submitted_on": "2026-11-26",
+      "read_on": "2026-12-09",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "data-and-evaluation",
+      "related_subcategories": [
+        "brain-models",
+        "motion-control"
+      ],
+      "classification_reason": "主要贡献是校准原子技能并重复组合、执行和验收，以规模化生成任务级移动操作示范。六点动作头与全身跟踪器也单独展开。",
+      "note_path": "papers/051-huscale.md",
+      "reader_path": "huscale.html",
+      "library_summary": "校准物体相对的原子技能，用导航、IK 和共享跟踪器生成示范，单卡峰值 683 条/小时。KeypointVLA 用六点轨迹和前序片段纠偏，真机用纯仿真训练的策略完成三项任务，成功数 8/10、7/10、4/10。",
+      "platform": "Unitree G1; MuJoCo; Viser; SONIC; ψ0; π0.5; GR00T",
+      "evidence": "sim-and-real",
+      "tags": [
+        "task-level-data-generation",
+        "atomic-skills",
+        "loco-manipulation",
+        "KeypointVLA",
+        "action-chunking",
+        "sim-to-real"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2611.36260v1",
+        "full_text": "https://arxiv.org/html/2611.36260v1",
+        "project": "https://guanyucai-sjtu.github.io/huscale-project-page/",
+        "code": "https://github.com/GuanyuCai-SJTU/Huscale",
+        "paper_license": "https://creativecommons.org/licenses/by/4.0/",
+        "pages": 11,
+        "sha256": "31f77201d92d679f71e511c721493dcd4aea1aa4c73aa3b20353ffbed58af174",
+        "source_record": "assets/051-huscale/source-record.json"
+      },
+      "figures_manifest": "assets/051-huscale/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/051-huscale/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "pipeline",
+          "page": 4,
+          "path": "assets/051-huscale/fig-02-pipeline.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "throughput",
+          "page": 6,
+          "path": "assets/051-huscale/fig-04-throughput.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "six-task-benchmark",
+          "page": 7,
+          "path": "assets/051-huscale/fig-05-six-task-benchmark.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "chunk-injection",
+          "page": 7,
+          "path": "assets/051-huscale/fig-06-chunk-injection.png"
+        },
+        {
+          "figure": "Figure 9",
+          "role": "real-robot",
+          "page": 8,
+          "path": "assets/051-huscale/fig-09-real-robot.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-09",
+        "value": "The official roadmap marks the calibration editor, six task recipes, tracker inference weights and MuJoCo collection, parallel collection, rendering and export as released. Generated datasets, KeypointVLA architecture and training, and deployment are still unchecked on that roadmap."
       }
     }
   ],

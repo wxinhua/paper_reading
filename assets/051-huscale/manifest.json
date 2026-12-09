@@ -1,0 +1,221 @@
+{
+  "paper_id": "051",
+  "title": "HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA",
+  "source_document": "https://arxiv.org/abs/2611.36260v1",
+  "source_url": "https://arxiv.org/pdf/2611.36260v1",
+  "source_version": "arXiv:2611.36260v1, 2026-11-26",
+  "source_sha256": "31f77201d92d679f71e511c721493dcd4aea1aa4c73aa3b20353ffbed58af174",
+  "source_pages": 11,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-09",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Guanyu Cai, Zheng Cao, Quanbao Lin, Tengjie Zhu, Guanzhu Ren, Yu Zhang, Tianchen Deng, Yao Mu",
+    "paper": "https://arxiv.org/abs/2611.36260v1",
+    "publication_license_record": "https://creativecommons.org/licenses/by/4.0/",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.08912655971479501,
+        0.3526170798898071,
+        0.910873440285205,
+        0.7561983471074379
+      ],
+      "crop_pdf_points": [
+        54.54545454545455,
+        279.27272727272725,
+        557.4545454545455,
+        598.9090909090909
+      ],
+      "crop_pixels": [
+        152,
+        776,
+        1548,
+        1664
+      ],
+      "dpi": 200,
+      "size_px": [
+        1396,
+        888
+      ],
+      "sha256": "91d40f8b5cb7c1f6b86bd284ebd8a0b84e725523ff3dc23e86b076cc9f3cc802",
+      "original_caption_source": "Figure 1, PDF page 1; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "pipeline",
+      "pdf_page": 4,
+      "file": "fig-02-pipeline.png",
+      "crop_normalized": [
+        0.0909090909090909,
+        0.08815426997245178,
+        0.910873440285205,
+        0.5853994490358126
+      ],
+      "crop_pdf_points": [
+        55.63636363636363,
+        69.81818181818181,
+        557.4545454545455,
+        463.6363636363636
+      ],
+      "crop_pixels": [
+        155,
+        194,
+        1548,
+        1288
+      ],
+      "dpi": 200,
+      "size_px": [
+        1393,
+        1094
+      ],
+      "sha256": "b2b2315e8791d76cca927b82646977d8359ed7efd986c8d4dc0805bb0d891701",
+      "original_caption_source": "Figure 2, PDF page 4; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "throughput",
+      "pdf_page": 6,
+      "file": "fig-04-throughput.png",
+      "crop_normalized": [
+        0.5133689839572193,
+        0.5344352617079889,
+        0.9090909090909091,
+        0.7410468319559228
+      ],
+      "crop_pdf_points": [
+        314.1818181818182,
+        423.27272727272725,
+        556.3636363636364,
+        586.9090909090909
+      ],
+      "crop_pixels": [
+        873,
+        1176,
+        1545,
+        1630
+      ],
+      "dpi": 200,
+      "size_px": [
+        672,
+        454
+      ],
+      "sha256": "a484f808d785e18bd11635127f0d681432690d8b0e833a525c88b5799b7e6f5f",
+      "original_caption_source": "Figure 4, PDF page 6; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "six-task-benchmark",
+      "pdf_page": 7,
+      "file": "fig-05-six-task-benchmark.png",
+      "crop_normalized": [
+        0.09269162210338681,
+        0.39669421487603307,
+        0.4884135472370767,
+        0.6873278236914601
+      ],
+      "crop_pdf_points": [
+        56.72727272727273,
+        314.1818181818182,
+        298.90909090909093,
+        544.3636363636364
+      ],
+      "crop_pixels": [
+        158,
+        873,
+        830,
+        1512
+      ],
+      "dpi": 200,
+      "size_px": [
+        672,
+        639
+      ],
+      "sha256": "07ece08f6540e0459a052e534535c0e60673e468975dff4a5b69ebcf98eb3281",
+      "original_caption_source": "Figure 5, PDF page 7; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "chunk-injection",
+      "pdf_page": 7,
+      "file": "fig-06-chunk-injection.png",
+      "crop_normalized": [
+        0.0909090909090909,
+        0.6928374655647384,
+        0.4884135472370767,
+        0.8994490358126722
+      ],
+      "crop_pdf_points": [
+        55.63636363636363,
+        548.7272727272727,
+        298.90909090909093,
+        712.3636363636364
+      ],
+      "crop_pixels": [
+        155,
+        1524,
+        830,
+        1979
+      ],
+      "dpi": 200,
+      "size_px": [
+        675,
+        455
+      ],
+      "sha256": "cdbc527c490c07880bf6474e30a5355a6101a5c364ab0d9763433bc50be2bccb",
+      "original_caption_source": "Figure 6, PDF page 7; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 9",
+      "role": "real-robot",
+      "pdf_page": 8,
+      "file": "fig-09-real-robot.png",
+      "crop_normalized": [
+        0.11051693404634581,
+        0.08815426997245178,
+        0.8877005347593583,
+        0.4765840220385675
+      ],
+      "crop_pdf_points": [
+        67.63636363636364,
+        69.81818181818181,
+        543.2727272727273,
+        377.45454545454544
+      ],
+      "crop_pixels": [
+        188,
+        194,
+        1509,
+        1048
+      ],
+      "dpi": 200,
+      "size_px": [
+        1321,
+        854
+      ],
+      "sha256": "32ddff00fc1c5c35bc557a7a77a52caf38b0b27f7531adb3c4b39f878a8a793e",
+      "original_caption_source": "Figure 9, PDF page 8; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    }
+  ]
+}
