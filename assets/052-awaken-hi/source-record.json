@@ -1,0 +1,52 @@
+{
+  "paper_id": "052",
+  "title": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
+  "arxiv_id": "2611.26420",
+  "version": "arXiv:2611.26420v1, 2026-11-19",
+  "read_on": "2026-12-10",
+  "source_document": "https://arxiv.org/abs/2611.26420v1",
+  "source_url": "https://arxiv.org/pdf/2611.26420v1",
+  "sha256": "ec42e8e14f483033f817cb38b1b4ce3d41a70ce08e83680c41f5b72a1573341f",
+  "pages": 19,
+  "bytes": 9256615,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2611.26420v1"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2611.26420v1"
+    },
+    {
+      "role": "project",
+      "url": "https://engineai-robotics.github.io/Awaken-HI/"
+    },
+    {
+      "role": "code",
+      "url": "https://github.com/engineai-robotics/Awaken-HI"
+    },
+    {
+      "role": "dataset",
+      "url": "https://huggingface.co/datasets/EngineAI-Embodied/Awaken-Human"
+    },
+    {
+      "role": "paper_license",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-10",
+    "value": "The official dataset card documents a public 200-hour left-eye release and a separate access-controlled 800-hour release. The official code roadmap still lists model code, weights, and simulation as pending."
+  },
+  "evidence_boundaries": [
+    "The whole-body skeleton is captured using PICO and five body-worn trackers; the egocentric video is used to reconstruct and replace hand annotations.",
+    "The public 200-hour LeRobot release uses a 57-dimensional export format, distinct from the paper policy’s 37-dimensional input state and 40-dimensional output actions.",
+    "The three pretraining motion branches use distinct encoders and decoders with a shared state encoder and DiT; only T800 action prediction is used in robot post-training and hardware deployment.",
+    "Scaling uses four nested subsets and equivalent-epoch checkpoints for offline fits. Robot success comparisons use the lowest held-out inference MSE checkpoint at each scale.",
+    "The ablation uses a separate 5,000-hour configuration and must be compared within Table 4.",
+    "Physical results require 150 hours of T800 teleoperation for post-training. Unseen-object claims refer to data absent from T800 post-training."
+  ],
+  "author_code_executed": false
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "papers": [
     {
       "id": "001",
@@ -6606,6 +6606,90 @@
       "code_status": {
         "checked_on": "2026-12-09",
         "value": "The official roadmap marks the calibration editor, six task recipes, tracker inference weights and MuJoCo collection, parallel collection, rendering and export as released. Generated datasets, KeypointVLA architecture and training, and deployment are still unchecked on that roadmap."
+      }
+    },
+    {
+      "id": "052",
+      "short_title": "Awaken-HI",
+      "title": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
+      "arxiv_id": "2611.26420",
+      "version": "arXiv:2611.26420v1, 2026-11-19",
+      "submitted_on": "2026-11-19",
+      "read_on": "2026-12-10",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "brain-models",
+      "related_subcategories": [
+        "data-and-evaluation"
+      ],
+      "classification_reason": "主要贡献是把原始人体动作直接接入预测机器人动作的共享专家。配套工作包括规模化人类数据集和数据缩放研究。",
+      "note_path": "papers/052-awaken-hi.md",
+      "reader_path": "awaken-hi.html",
+      "library_summary": "用约 5 万小时同步第一视角视频与全身人体运动预训练，让人体、腕姿和重定向 T800 动作监督共享专家。150 小时 T800 后训练后，八项真机任务平均 93.75%；人体运动消融在独立 5k 小时配置下为 13.3%→43.3%。",
+      "platform": "EngineAI T800; Awaken-Human; PICO; Qwen3-VL; GMR; DiT",
+      "evidence": "real-robot",
+      "tags": [
+        "egocentric-video",
+        "whole-body-motion",
+        "cross-embodiment",
+        "VLA-pretraining",
+        "loco-manipulation",
+        "scaling-law"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2611.26420v1",
+        "full_text": "https://arxiv.org/html/2611.26420v1",
+        "project": "https://engineai-robotics.github.io/Awaken-HI/",
+        "code": "https://github.com/engineai-robotics/Awaken-HI",
+        "dataset": "https://huggingface.co/datasets/EngineAI-Embodied/Awaken-Human",
+        "paper_license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "pages": 19,
+        "sha256": "ec42e8e14f483033f817cb38b1b4ce3d41a70ce08e83680c41f5b72a1573341f",
+        "source_record": "assets/052-awaken-hi/source-record.json"
+      },
+      "figures_manifest": "assets/052-awaken-hi/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/052-awaken-hi/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "dataset",
+          "page": 4,
+          "path": "assets/052-awaken-hi/fig-02-dataset.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "two-stage-training",
+          "page": 6,
+          "path": "assets/052-awaken-hi/fig-04-two-stage-training.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "real-robot-tasks",
+          "page": 10,
+          "path": "assets/052-awaken-hi/fig-05-real-robot-tasks.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "scaling",
+          "page": 11,
+          "path": "assets/052-awaken-hi/fig-06-scaling.png"
+        },
+        {
+          "figure": "Figure 7",
+          "role": "depth-supervision",
+          "page": 14,
+          "path": "assets/052-awaken-hi/fig-07-depth-supervision.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-10",
+        "value": "The official dataset card documents a public 200-hour left-eye release and a separate access-controlled 800-hour release. The official code roadmap still lists model code, weights, and simulation as pending."
       }
     }
   ],

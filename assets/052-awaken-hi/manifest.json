@@ -1,0 +1,222 @@
+{
+  "paper_id": "052",
+  "title": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
+  "source_document": "https://arxiv.org/abs/2611.26420v1",
+  "source_url": "https://arxiv.org/pdf/2611.26420v1",
+  "source_version": "arXiv:2611.26420v1, 2026-11-19",
+  "source_sha256": "ec42e8e14f483033f817cb38b1b4ce3d41a70ce08e83680c41f5b72a1573341f",
+  "source_pages": 19,
+  "page_size_points": [
+    595.276,
+    841.89
+  ],
+  "extracted_on": "2026-12-10",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "EngineAI",
+    "paper": "https://arxiv.org/abs/2611.26420v1",
+    "publication_license_record": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "change": "Figure and caption cropped from page",
+    "crop_license": "CC BY-NC-SA 4.0"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.2325125610234116,
+        0.9014725942251998,
+        0.5799451234721876
+      ],
+      "crop_pdf_points": [
+        58.5,
+        195.75,
+        536.625,
+        488.25
+      ],
+      "crop_pixels": [
+        162,
+        544,
+        1491,
+        1356
+      ],
+      "dpi": 200,
+      "size_px": [
+        1329,
+        812
+      ],
+      "sha256": "994bb1ee757866ae3bece73de7da7d88268501cc9785348ae97ba59dccb0b6fb",
+      "original_caption_source": "Figure 1, PDF page 1; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "dataset",
+      "pdf_page": 4,
+      "file": "fig-02-dataset.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.10022093147560845,
+        0.9014725942251998,
+        0.4329544239746285
+      ],
+      "crop_pdf_points": [
+        58.5,
+        84.375,
+        536.625,
+        364.5
+      ],
+      "crop_pixels": [
+        162,
+        234,
+        1491,
+        1012
+      ],
+      "dpi": 200,
+      "size_px": [
+        1329,
+        778
+      ],
+      "sha256": "013489572c5656fb5c0abad5c9acd89465e0e3e162b659574bd88067c5d70635",
+      "original_caption_source": "Figure 2, PDF page 4; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "two-stage-training",
+      "pdf_page": 6,
+      "file": "fig-04-two-stage-training.png",
+      "crop_normalized": [
+        0.0963838622756503,
+        0.09888465238926701,
+        0.9014725942251998,
+        0.40222000498877525
+      ],
+      "crop_pdf_points": [
+        57.375,
+        83.25,
+        536.625,
+        338.625
+      ],
+      "crop_pixels": [
+        159,
+        231,
+        1491,
+        941
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        710
+      ],
+      "sha256": "3e05137eb119cd8e9919653efedba2510b160353a2d2ef05e0b705241ef1f7fe",
+      "original_caption_source": "Figure 4, PDF page 6; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "real-robot-tasks",
+      "pdf_page": 10,
+      "file": "fig-05-real-robot-tasks.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.09888465238926701,
+        0.9033624738776636,
+        0.7750418700780387
+      ],
+      "crop_pdf_points": [
+        58.5,
+        83.25,
+        537.75,
+        652.5
+      ],
+      "crop_pixels": [
+        162,
+        231,
+        1494,
+        1812
+      ],
+      "dpi": 200,
+      "size_px": [
+        1332,
+        1581
+      ],
+      "sha256": "cd681d9cc6efe0f1b521704c38ba24aea5a78c53982ffde3fbfa14a0e5db047b",
+      "original_caption_source": "Figure 5, PDF page 10; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "scaling",
+      "pdf_page": 11,
+      "file": "fig-06-scaling.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.10022093147560845,
+        0.9014725942251998,
+        0.3273883761536543
+      ],
+      "crop_pdf_points": [
+        58.5,
+        84.375,
+        536.625,
+        275.625
+      ],
+      "crop_pixels": [
+        162,
+        234,
+        1491,
+        766
+      ],
+      "dpi": 200,
+      "size_px": [
+        1329,
+        532
+      ],
+      "sha256": "981b7223dccf972c34c3c1ff1a22e748792156acb41ad1b22a3a18d22a477ec1",
+      "original_caption_source": "Figure 6, PDF page 11; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 7",
+      "role": "depth-supervision",
+      "pdf_page": 14,
+      "file": "fig-07-depth-supervision.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.09621209421658411,
+        0.9014725942251998,
+        0.5492107044863344
+      ],
+      "crop_pdf_points": [
+        58.5,
+        81.0,
+        536.625,
+        462.375
+      ],
+      "crop_pixels": [
+        162,
+        225,
+        1491,
+        1284
+      ],
+      "dpi": 200,
+      "size_px": [
+        1329,
+        1059
+      ],
+      "sha256": "89a41ab0d0f48fc3c2529388f3d9b7abb4751b5a5e061a11da16ec0c9f76b455",
+      "original_caption_source": "Figure 7, PDF page 14; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    }
+  ]
+}
