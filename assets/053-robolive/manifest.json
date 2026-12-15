@@ -1,0 +1,221 @@
+{
+  "paper_id": "053",
+  "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+  "source_document": "https://arxiv.org/abs/2612.15093v1",
+  "source_url": "https://arxiv.org/pdf/2612.15093v1",
+  "source_version": "arXiv:2612.15093v1, 2026-12-09",
+  "source_sha256": "d5bffa2b6ea0f7455c515686106a1a79c77b6e49baec2d8d46389c5b8b1301aa",
+  "source_pages": 13,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-15",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Bingxuan Li, Yizhuo Wu, Siqi Song, Rui Yang, Tong Zhang, Huan Zhang",
+    "paper": "https://arxiv.org/abs/2612.15093v1",
+    "publication_license_record": "https://creativecommons.org/licenses/by/4.0/",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.0819964349376114,
+        0.22589531680440772,
+        0.9197860962566844,
+        0.7837465564738292
+      ],
+      "crop_pdf_points": [
+        50.18181818181818,
+        178.9090909090909,
+        562.9090909090909,
+        620.7272727272727
+      ],
+      "crop_pixels": [
+        139,
+        497,
+        1564,
+        1724
+      ],
+      "dpi": 200,
+      "size_px": [
+        1425,
+        1227
+      ],
+      "sha256": "69abab8b1ac30527fc25a51c6f07ffab3184f30abb7acfd40a580d54aa9c1cd5",
+      "original_caption_source": "Figure 1, PDF page 1; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "multi-rate-execution",
+      "pdf_page": 5,
+      "file": "fig-02-multi-rate-execution.png",
+      "crop_normalized": [
+        0.0819964349376114,
+        0.06887052341597796,
+        0.9215686274509803,
+        0.3044077134986226
+      ],
+      "crop_pdf_points": [
+        50.18181818181818,
+        54.54545454545455,
+        564.0,
+        241.0909090909091
+      ],
+      "crop_pixels": [
+        139,
+        152,
+        1567,
+        670
+      ],
+      "dpi": 200,
+      "size_px": [
+        1428,
+        518
+      ],
+      "sha256": "635074ea6a70bf2d5fca3b3171516faa424a3c815b5ee6bc88c9469ad8f63a20",
+      "original_caption_source": "Figure 2, PDF page 5; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "probe-training",
+      "pdf_page": 6,
+      "file": "fig-03-probe-training.png",
+      "crop_normalized": [
+        0.0819964349376114,
+        0.06611570247933884,
+        0.9215686274509803,
+        0.4490358126721763
+      ],
+      "crop_pdf_points": [
+        50.18181818181818,
+        52.36363636363637,
+        564.0,
+        355.6363636363636
+      ],
+      "crop_pixels": [
+        139,
+        145,
+        1567,
+        988
+      ],
+      "dpi": 200,
+      "size_px": [
+        1428,
+        843
+      ],
+      "sha256": "d06df98312533320985e72462a2c5fa4e89e4943140f0d8dff6996ba28b0bafc",
+      "original_caption_source": "Figure 3, PDF page 6; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "libero-pro-latency",
+      "pdf_page": 7,
+      "file": "fig-04-libero-pro-latency.png",
+      "crop_normalized": [
+        0.0819964349376114,
+        0.2975206611570248,
+        0.9215686274509803,
+        0.5082644628099173
+      ],
+      "crop_pdf_points": [
+        50.18181818181818,
+        235.63636363636363,
+        564.0,
+        402.54545454545456
+      ],
+      "crop_pixels": [
+        139,
+        655,
+        1567,
+        1118
+      ],
+      "dpi": 200,
+      "size_px": [
+        1428,
+        463
+      ],
+      "sha256": "43cec86cfcf372a451457222ba6156c874b2b180229c5eaf0f3b6de6f471cfc4",
+      "original_caption_source": "Figure 4, PDF page 7; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "moving-objects",
+      "pdf_page": 8,
+      "file": "fig-06-moving-objects.png",
+      "crop_normalized": [
+        0.0819964349376114,
+        0.2741046831955923,
+        0.9215686274509803,
+        0.41597796143250687
+      ],
+      "crop_pdf_points": [
+        50.18181818181818,
+        217.0909090909091,
+        564.0,
+        329.45454545454544
+      ],
+      "crop_pixels": [
+        139,
+        603,
+        1567,
+        915
+      ],
+      "dpi": 200,
+      "size_px": [
+        1428,
+        312
+      ],
+      "sha256": "f805bbc28280fd17e7f7ac7a771274edafcfb56f9871cf6935aca9e89376f197",
+      "original_caption_source": "Figure 6, PDF page 8; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 7",
+      "role": "real-robot",
+      "pdf_page": 9,
+      "file": "fig-07-real-robot.png",
+      "crop_normalized": [
+        0.0819964349376114,
+        0.07162534435261708,
+        0.9215686274509803,
+        0.6019283746556474
+      ],
+      "crop_pdf_points": [
+        50.18181818181818,
+        56.72727272727273,
+        564.0,
+        476.72727272727275
+      ],
+      "crop_pixels": [
+        139,
+        158,
+        1567,
+        1324
+      ],
+      "dpi": 200,
+      "size_px": [
+        1428,
+        1166
+      ],
+      "sha256": "e495347999b36fa5971d23a64e5009fa8f25d07c18754e0f7d5eb818150a62a2",
+      "original_caption_source": "Figure 7, PDF page 9; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    }
+  ]
+}

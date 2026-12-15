@@ -1,0 +1,47 @@
+{
+  "paper_id": "053",
+  "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+  "arxiv_id": "2612.15093",
+  "version": "arXiv:2612.15093v1, 2026-12-09",
+  "read_on": "2026-12-15",
+  "source_document": "https://arxiv.org/abs/2612.15093v1",
+  "source_url": "https://arxiv.org/pdf/2612.15093v1",
+  "sha256": "d5bffa2b6ea0f7455c515686106a1a79c77b6e49baec2d8d46389c5b8b1301aa",
+  "pages": 13,
+  "bytes": 3211171,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2612.15093v1"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2612.15093v1"
+    },
+    {
+      "role": "project",
+      "url": "https://robolive-latent2target.github.io/"
+    },
+    {
+      "role": "code",
+      "url": "https://github.com/robolive-latent2target/RoboLive"
+    },
+    {
+      "role": "paper_license",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-15",
+    "value": "The official repository contained README, LICENSE and demonstration assets at the time of checking. Runnable code, probe weights and training data were not verified as released."
+  },
+  "evidence_boundaries": [
+    "The frozen VLM decodes short plans at events. The grounding path only performs prefill and probe, around 4–5 Hz; the hand-coded mechanical-arm controller runs at 20 Hz.",
+    "Latent2Target predicts a 2D action target, lifted using depth. Training uses simulator geometry labels and does not train a robot-action policy.",
+    "Table 4 reports 300 held-out frames and 200 look-alike queries for its instance metric. Its 17x speed ratio is for target grounding; 5.9x compares median task time on LIBERO-PRO.",
+    "Table 5 covers 120 moving episodes over the specified speed range and budgets. Real-robot results are five tasks and five trials each on a single xArm6.",
+    "MotorMind scored 25/25 and RoboLive 24/25 in Table 6; real-robot speedups use successful-trial wall-clock averages and do not imply a higher success rate."
+  ],
+  "author_code_executed": false
+}

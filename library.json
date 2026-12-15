@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-15",
   "papers": [
     {
       "id": "001",
@@ -6691,6 +6691,85 @@
         "checked_on": "2026-12-10",
         "value": "The official dataset card documents a public 200-hour left-eye release and a separate access-controlled 800-hour release. The official code roadmap still lists model code, weights, and simulation as pending."
       }
+    },
+    {
+      "id": "053",
+      "short_title": "RoboLive",
+      "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+      "arxiv_id": "2612.15093",
+      "version": "arXiv:2612.15093v1, 2026-12-09",
+      "submitted_on": "2026-12-09",
+      "read_on": "2026-12-15",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "robot-manipulation",
+      "classification_reason": "实验验证使用单臂机械臂，贡献集中于 VLM 目标定位和实时操作执行。",
+      "note_path": "papers/053-robolive.md",
+      "reader_path": "robolive.html",
+      "library_summary": "冻结 VLM 按事件组合动作块，用小探针以 4–5 Hz 从注意力读出目标，20 Hz 执行。LIBERO-PRO 成功中位耗时 11.7 s，对照 CaPtain 68.7 s；动态仿真成功 32.3%，xArm6 真机 24/25。",
+      "platform": "xArm6; LIBERO-PRO; RoboLab; Qwen3.8-Flash-Next",
+      "evidence": "sim-and-real",
+      "tags": [
+        "robot-manipulation",
+        "VLM",
+        "latent-grounding",
+        "visual-servoing",
+        "real-time-control",
+        "sim-to-real"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2612.15093v1",
+        "full_text": "https://arxiv.org/html/2612.15093v1",
+        "project": "https://robolive-latent2target.github.io/",
+        "code": "https://github.com/robolive-latent2target/RoboLive",
+        "paper_license": "https://creativecommons.org/licenses/by/4.0/",
+        "pages": 13,
+        "sha256": "d5bffa2b6ea0f7455c515686106a1a79c77b6e49baec2d8d46389c5b8b1301aa",
+        "source_record": "assets/053-robolive/source-record.json"
+      },
+      "figures_manifest": "assets/053-robolive/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/053-robolive/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "multi-rate-execution",
+          "page": 5,
+          "path": "assets/053-robolive/fig-02-multi-rate-execution.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "probe-training",
+          "page": 6,
+          "path": "assets/053-robolive/fig-03-probe-training.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "libero-pro-latency",
+          "page": 7,
+          "path": "assets/053-robolive/fig-04-libero-pro-latency.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "moving-objects",
+          "page": 8,
+          "path": "assets/053-robolive/fig-06-moving-objects.png"
+        },
+        {
+          "figure": "Figure 7",
+          "role": "real-robot",
+          "page": 9,
+          "path": "assets/053-robolive/fig-07-real-robot.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-15",
+        "value": "The official repository contained README, LICENSE and demonstration assets at the time of checking. Runnable code, probe weights and training data were not verified as released."
+      }
     }
   ],
   "batches": [
@@ -6816,6 +6895,11 @@
       "id": "icl-vla",
       "label": "ICL-VLA",
       "description": "通过示范上下文适应任务的视觉语言动作模型。"
+    },
+    {
+      "id": "robot-manipulation",
+      "label": "机器人操作",
+      "description": "以机械臂等操作平台为主的视觉语言动作、空间定位与闭环执行。"
     }
   ],
   "repository": {

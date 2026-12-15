@@ -4,7 +4,7 @@
 
 **[在线阅读目录](https://wxinhua.github.io/paper_reading/)** · [统一笔记模板](template.md) · [维护说明](CONTRIBUTING.md)
 
-当前共 **52 篇**，保存 **191 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
+当前共 **53 篇**，保存 **197 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
 
 ## 分类
 
@@ -17,6 +17,8 @@
 每篇按主要贡献确定一个主子类，跨模块工作标注关联方向，篇数不重复计算。分类是笔记库的组织判断。TextOp 属于文字动作生成；VIRAL、FetchMan 属于视觉任务策略，这个分组不把它们都称为基础 VLA。
 
 **[ICL-VLA · 5 篇](https://wxinhua.github.io/paper_reading/#category-icl-vla)**：示范上下文条件下的视觉语言动作适应。另有[专题阅读清单](research/icl-vla.md)，不重复计入正式篇数。
+
+**[机器人操作 · 1 篇](https://wxinhua.github.io/paper_reading/#category-robot-manipulation)** 关注机械臂视觉定位与闭环执行。
 
 ## 论文笔记
 
@@ -84,6 +86,7 @@
 - 050 · [EXE · 因子化潜在动作与跨构型 VLA 预训练](papers/050-exe.md)
 - 051 · [HuScale · 任务级示范生成与 KeypointVLA](papers/051-huscale.md)
 - 052 · [Awaken-HI · 规模化全身人体经验与共享动作专家](papers/052-awaken-hi.md)
+- 053 · [RoboLive · 潜在目标定位与实时机械臂操作](papers/053-robolive.md)
 
 ## 更新方式
 
@@ -109,5 +112,5 @@ python3 tools/build_site.py
 
 论文图片与论文内容的权利归原作者；各笔记和图像记录保留原始出处。论文事实与阅读者判断分开；不同实验协议下的成功率不直接排名。
 
-最后整理：**2026-12-10**。
+最后整理：**2026-12-15**。
 
