@@ -1,0 +1,254 @@
+{
+  "paper_id": "054",
+  "title": "EgoLAP: Learning from Egocentric Human Data through Language-Action Reasoning",
+  "source_document": "https://arxiv.org/abs/2610.08726v1",
+  "source_url": "https://arxiv.org/pdf/2610.08726v1",
+  "source_version": "arXiv:2610.08726v1, 2026-10-06",
+  "source_sha256": "9620626c503d074e1b5653fce98a18c70d3457d600646683cf750d7f56509e2b",
+  "source_pages": 30,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-18",
+  "extraction": "Original PDF rendered with system Poppler and cropped; no redrawing",
+  "attribution": {
+    "authors": "Lihan Zha, Shresth Grover, Tenny Yin, Samuel M. Bateman, Hengkai Pan, Mengchao Zhang, Aykut Onol, Allen Z. Ren, Dhruv Shah, Anirudha Majumdar",
+    "paper": "https://arxiv.org/abs/2610.08726v1",
+    "publication_license_record": "https://creativecommons.org/licenses/by/4.0/",
+    "change": "Figure and caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.11051693404634581,
+        0.5137741046831956,
+        0.8930481283422459,
+        0.803030303030303
+      ],
+      "crop_pdf_points": [
+        67.63636363636364,
+        406.90909090909093,
+        546.5454545454545,
+        636.0
+      ],
+      "crop_pixels": [
+        188,
+        1130,
+        1518,
+        1767
+      ],
+      "dpi": 200,
+      "size_px": [
+        1330,
+        637
+      ],
+      "sha256": "d9b33ccc84aeec64ac680a07c38165f4189c2b8a14b07bd837dbf12fa8b5dee6",
+      "original_caption_source": "Figure 1, PDF page 1; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "human-robot-language",
+      "pdf_page": 3,
+      "file": "fig-02-human-robot-language.png",
+      "crop_normalized": [
+        0.11051693404634581,
+        0.07575757575757576,
+        0.8948306595365418,
+        0.34573002754820936
+      ],
+      "crop_pdf_points": [
+        67.63636363636364,
+        60.0,
+        547.6363636363636,
+        273.8181818181818
+      ],
+      "crop_pixels": [
+        188,
+        167,
+        1521,
+        761
+      ],
+      "dpi": 200,
+      "size_px": [
+        1333,
+        594
+      ],
+      "sha256": "cc1c3fc1e51630cdf14bab5320bbc33f3a46c068dbb31fa3be19d55606c64ba7",
+      "original_caption_source": "Figure 2, PDF page 3; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "zero-shot-evaluation",
+      "pdf_page": 7,
+      "file": "fig-04-zero-shot-evaluation.png",
+      "crop_normalized": [
+        0.11051693404634581,
+        0.0743801652892562,
+        0.8948306595365418,
+        0.47520661157024796
+      ],
+      "crop_pdf_points": [
+        67.63636363636364,
+        58.90909090909091,
+        547.6363636363636,
+        376.3636363636364
+      ],
+      "crop_pixels": [
+        188,
+        164,
+        1521,
+        1045
+      ],
+      "dpi": 200,
+      "size_px": [
+        1333,
+        881
+      ],
+      "sha256": "949ed3de2a0f2187e394d41beb670f9f4d7ddeff8d7c4ca53039517d1b114ba8",
+      "original_caption_source": "Figure 4, PDF page 7; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "reasoning-ablation",
+      "pdf_page": 8,
+      "file": "fig-06-reasoning-ablation.png",
+      "crop_normalized": [
+        0.5686274509803921,
+        0.48760330578512395,
+        0.8948306595365418,
+        0.7575757575757576
+      ],
+      "crop_pdf_points": [
+        348.0,
+        386.1818181818182,
+        547.6363636363636,
+        600.0
+      ],
+      "crop_pixels": [
+        967,
+        1073,
+        1521,
+        1667
+      ],
+      "dpi": 200,
+      "size_px": [
+        554,
+        594
+      ],
+      "sha256": "3843a8a85fb763400d224de2a474403ae656f9015116e75de8d566340b41413a",
+      "original_caption_source": "Figure 6, PDF page 8; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 8",
+      "role": "model-architecture",
+      "pdf_page": 16,
+      "file": "fig-08-model-architecture.png",
+      "crop_normalized": [
+        0.10873440285204991,
+        0.18319559228650137,
+        0.8930481283422459,
+        0.5950413223140496
+      ],
+      "crop_pdf_points": [
+        66.54545454545455,
+        145.0909090909091,
+        546.5454545454545,
+        471.27272727272725
+      ],
+      "crop_pixels": [
+        185,
+        403,
+        1518,
+        1309
+      ],
+      "dpi": 200,
+      "size_px": [
+        1333,
+        906
+      ],
+      "sha256": "4d8b2c4c3fda4b9df9d7da9731edbcd65818e2b6b2141018445e1cd16e1a1bad",
+      "original_caption_source": "Figure 8, PDF page 16; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 9",
+      "role": "data-mixture",
+      "pdf_page": 20,
+      "file": "fig-09-data-mixture.png",
+      "crop_normalized": [
+        0.11051693404634581,
+        0.30303030303030304,
+        0.8930481283422459,
+        0.6088154269972452
+      ],
+      "crop_pdf_points": [
+        67.63636363636364,
+        240.0,
+        546.5454545454545,
+        482.1818181818182
+      ],
+      "crop_pixels": [
+        188,
+        667,
+        1518,
+        1339
+      ],
+      "dpi": 200,
+      "size_px": [
+        1330,
+        672
+      ],
+      "sha256": "7e6eeb3bd1a8b160d74870cff461136aa50e0ae9f9e04bbda077a2dcb3461568",
+      "original_caption_source": "Figure 9, PDF page 20; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    },
+    {
+      "figure": "Figure 10",
+      "role": "human-motion-expert",
+      "pdf_page": 24,
+      "file": "fig-10-human-motion-expert.png",
+      "crop_normalized": [
+        0.11051693404634581,
+        0.19834710743801653,
+        0.8948306595365418,
+        0.46418732782369143
+      ],
+      "crop_pdf_points": [
+        67.63636363636364,
+        157.0909090909091,
+        547.6363636363636,
+        367.6363636363636
+      ],
+      "crop_pixels": [
+        188,
+        436,
+        1521,
+        1021
+      ],
+      "dpi": 200,
+      "size_px": [
+        1333,
+        585
+      ],
+      "sha256": "8a1aa8c7cf8b0f7648708714ede4de99bfea702e73c612deaf6bf5349c7fd8e4",
+      "original_caption_source": "Figure 10, PDF page 24; complete original English caption preserved in image",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified original content and complete caption in rendered crop"
+    }
+  ]
+}

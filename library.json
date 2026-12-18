@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-18",
   "papers": [
     {
       "id": "001",
@@ -6769,6 +6769,90 @@
       "code_status": {
         "checked_on": "2026-12-15",
         "value": "The official repository contained README, LICENSE and demonstration assets at the time of checking. Runnable code, probe weights and training data were not verified as released."
+      }
+    },
+    {
+      "id": "054",
+      "short_title": "EgoLAP",
+      "title": "EgoLAP: Learning from Egocentric Human Data through Language-Action Reasoning",
+      "arxiv_id": "2610.08726",
+      "version": "arXiv:2610.08726v1, 2026-10-06",
+      "submitted_on": "2026-10-06",
+      "read_on": "2026-12-18",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "robot-manipulation",
+      "classification_reason": "实证集中在桌面单臂与双臂数据共训，以及定制双臂 YAM 的跨构型操作评估。",
+      "note_path": "papers/054-egolap.md",
+      "reader_path": "egolap.html",
+      "library_summary": "把一秒人手和机器人末端轨迹转为同一种语言动作，并用物理理由监督 VLM。连续专家同时学两种数值轨迹，部署直接输出 30×14 连续动作。双臂 YAM 平均真机阶段进度 80.1%，仿真成功率 38.3%。",
+      "platform": "Bimanual YAM; ABC simulation; EgoVerse; DROID; PaliGemma",
+      "evidence": "sim-and-real",
+      "tags": [
+        "robot-manipulation",
+        "egocentric-video",
+        "cross-embodiment",
+        "language-actions",
+        "motion-reasoning",
+        "VLA-pretraining"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2610.08726v1",
+        "full_text": "https://arxiv.org/html/2610.08726v1",
+        "project": "https://ego-lap.github.io/",
+        "paper_license": "https://creativecommons.org/licenses/by/4.0/",
+        "pages": 30,
+        "sha256": "9620626c503d074e1b5653fce98a18c70d3457d600646683cf750d7f56509e2b",
+        "source_record": "assets/054-egolap/source-record.json"
+      },
+      "figures_manifest": "assets/054-egolap/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/054-egolap/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "human-robot-language",
+          "page": 3,
+          "path": "assets/054-egolap/fig-02-human-robot-language.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "zero-shot-evaluation",
+          "page": 7,
+          "path": "assets/054-egolap/fig-04-zero-shot-evaluation.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "reasoning-ablation",
+          "page": 8,
+          "path": "assets/054-egolap/fig-06-reasoning-ablation.png"
+        },
+        {
+          "figure": "Figure 8",
+          "role": "model-architecture",
+          "page": 16,
+          "path": "assets/054-egolap/fig-08-model-architecture.png"
+        },
+        {
+          "figure": "Figure 9",
+          "role": "data-mixture",
+          "page": 20,
+          "path": "assets/054-egolap/fig-09-data-mixture.png"
+        },
+        {
+          "figure": "Figure 10",
+          "role": "human-motion-expert",
+          "page": 24,
+          "path": "assets/054-egolap/fig-10-human-motion-expert.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-18",
+        "value": "The official project page marks code and checkpoints Coming soon. The public GitHub site repository hosts the project page, with no training release verified."
       }
     }
   ],

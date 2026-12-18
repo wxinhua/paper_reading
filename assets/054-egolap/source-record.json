@@ -1,0 +1,44 @@
+{
+  "paper_id": "054",
+  "title": "EgoLAP: Learning from Egocentric Human Data through Language-Action Reasoning",
+  "arxiv_id": "2610.08726",
+  "version": "arXiv:2610.08726v1, 2026-10-06",
+  "read_on": "2026-12-18",
+  "source_document": "https://arxiv.org/abs/2610.08726v1",
+  "source_url": "https://arxiv.org/pdf/2610.08726v1",
+  "sha256": "9620626c503d074e1b5653fce98a18c70d3457d600646683cf750d7f56509e2b",
+  "pages": 30,
+  "bytes": 11599693,
+  "source_preserved_unmodified": true,
+  "official_sources": [
+    {
+      "role": "paper",
+      "url": "https://arxiv.org/abs/2610.08726v1"
+    },
+    {
+      "role": "full_text",
+      "url": "https://arxiv.org/html/2610.08726v1"
+    },
+    {
+      "role": "project",
+      "url": "https://ego-lap.github.io/"
+    },
+    {
+      "role": "paper_license",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "release_status": {
+    "checked_on": "2026-12-18",
+    "value": "The official project page marks code and checkpoints Coming soon. The public GitHub site repository hosts the project page, with no training release verified."
+  },
+  "evidence_boundaries": [
+    "The real-robot result of 80.1% is mean ordered-stage progress over five tasks, totaling 52 trials per policy. Simulation reports task success over 1,400 episodes.",
+    "Human poses supervise both the VLM textual targets and the continuous action expert. Flow-matching gradients are stopped at the VLM boundary.",
+    "Deployed expert attends to observation, instruction and state features, with no reasoning or language-action decoding.",
+    "Only MECKA and DROID provide motion rationale labels (32 percent of batch sampling mass). The annotation teacher receives the ground-truth language action offline.",
+    "The robot-only and human-plus-robot comparison reallocates the human share to robot data at fixed compute. The main EgoLAP model stops at 30k steps, versus up to 40k for other variants.",
+    "The action-expert masking ablation compares both checkpoints at 25k, with 33.6 and 29.2 percent overall success. Unseen-arm placement and camera setup were tested on customized bimanual YAM."
+  ],
+  "author_code_executed": false
+}
