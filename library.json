@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-21",
   "papers": [
     {
       "id": "001",
@@ -6853,6 +6853,112 @@
       "code_status": {
         "checked_on": "2026-12-18",
         "value": "The official project page marks code and checkpoints Coming soon. The public GitHub site repository hosts the project page, with no training release verified."
+      }
+    },
+    {
+      "id": "055",
+      "short_title": "SuperSONIC",
+      "title": "SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation",
+      "version": "NVIDIA technical report v0, 2026-12-18",
+      "submitted_on": "2026-12-18",
+      "read_on": "2026-12-21",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "brain-models",
+      "related_subcategories": [
+        "motion-control",
+        "data-and-evaluation"
+      ],
+      "classification_reason": "共享感知策略把视觉与语言目标转成全身指令，统一导航、地形和操作。关联底层跟踪控制器及跨控制器数据复用。",
+      "note_path": "papers/055-supersonic.md",
+      "reader_path": "supersonic.html",
+      "library_summary": "用运动码、意图码和夹爪宽度统一导航、地形与抓放。按力矩和扰动反馈重拟合旧示范。G1 真机实地楼梯单次完成 171/176，桌面抓取允许两次自主重试后成功 94/100。",
+      "platform": "Unitree G1 / Isaac Lab / Jetson Thor / GR00T 2 Lightning / Qwen3.5-9B",
+      "evidence": "sim-and-real",
+      "tags": [
+        "whole-body-control",
+        "loco-manipulation",
+        "motion-retokenization",
+        "VLA",
+        "WAM",
+        "FSQ",
+        "GRPO",
+        "SONIC"
+      ],
+      "sources": {
+        "paper": "https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf",
+        "project": "https://nvlabs.github.io/SuperSONIC/",
+        "pages": 123,
+        "sha256": "7358bbd6c80f59ff8cad1abb6d2adcfb90e3378b31e44441eaf6965cfa85687b",
+        "source_record": "assets/055-supersonic/source-record.json"
+      },
+      "figures_manifest": "assets/055-supersonic/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 4,
+          "path": "assets/055-supersonic/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "visual-goals",
+          "page": 5,
+          "path": "assets/055-supersonic/fig-02-visual-goals.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "data",
+          "page": 6,
+          "path": "assets/055-supersonic/fig-03-data.png"
+        },
+        {
+          "figure": "Figure 20",
+          "role": "whole-body-controller",
+          "page": 21,
+          "path": "assets/055-supersonic/fig-20-whole-body-controller.png"
+        },
+        {
+          "figure": "Figure 22",
+          "role": "flow-policy",
+          "page": 26,
+          "path": "assets/055-supersonic/fig-22-flow-policy.png"
+        },
+        {
+          "figure": "Figure 23",
+          "role": "autoregressive",
+          "page": 27,
+          "path": "assets/055-supersonic/fig-23-autoregressive.png"
+        },
+        {
+          "figure": "Figure 28",
+          "role": "retokenization",
+          "page": 32,
+          "path": "assets/055-supersonic/fig-28-retokenization.png"
+        },
+        {
+          "figure": "Figure 32",
+          "role": "system-2",
+          "page": 37,
+          "path": "assets/055-supersonic/fig-32-system-2.png"
+        },
+        {
+          "figure": "Figure 33",
+          "role": "grpo",
+          "page": 38,
+          "path": "assets/055-supersonic/fig-33-grpo.png"
+        },
+        {
+          "figure": "Figure 65",
+          "role": "deployment",
+          "page": 113,
+          "path": "assets/055-supersonic/fig-65-deployment.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-21",
+        "value": "Official project lists code and tablet app as forthcoming."
       }
     }
   ],

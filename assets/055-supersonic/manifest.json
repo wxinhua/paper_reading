@@ -1,0 +1,353 @@
+{
+  "paper_id": "055",
+  "title": "SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation",
+  "source_url": "https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf",
+  "source_version": "NVIDIA technical report v0, 2026-12-18",
+  "source_sha256": "7358bbd6c80f59ff8cad1abb6d2adcfb90e3378b31e44441eaf6965cfa85687b",
+  "source_pages": 123,
+  "page_size_points": [
+    595.276,
+    841.89
+  ],
+  "extracted_on": "2026-12-21",
+  "extraction": "Poppler crop of original PDF with caption, no redrawing",
+  "attribution": {
+    "authors": "Zhengyi Luo, Jinhyung Park, Fernando Castañeda, Chenran Li, Qingwei Ben, Ye Yuan, Tingwu Wang, Zhenhao Zhou, Xueting Li, David Sami, Jingbo Wang, Yu Lei, Zi-Ang Cao, Zi Wang, Dvij Kalaria, Mengchao Zhang, David Minor, Xianghui Xie, Aryan Mangla, Hanwen Wang, Tianyi Xie, Yan Chang, Yuchen Deng, Fengyuan Hu, Umar Iqbal, Eugene Jeong, Jan Kautz, Yitang Li, Edy Lim, Chirag Majithia, Soha Pouya, Yun Qian, Guanzhi Wang, Jing Wang, Haoyang Weng, Sam Wu, Mengda Xu, Shenli Yuan, Simon Yuen, Ruijie Zheng, Linxi “Jim” Fan, Yuke Zhu",
+    "paper": "https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf",
+    "publication_license_record": "© 2026 NVIDIA. All rights reserved. See p. 1.",
+    "change": "Figure and original caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 4,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.12785518298114956,
+        0.9113755636041098,
+        0.575989737376617
+      ],
+      "crop_pdf_points": [
+        54.72,
+        107.64,
+        542.52,
+        484.92
+      ],
+      "crop_pixels": [
+        152,
+        299,
+        1507,
+        1347
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        1048
+      ],
+      "sha256": "0c90fdb722a92632613c0390551a908f5155f490b12412b7ce78d984d1c0921f",
+      "original_caption_source": "Figure 1, PDF page 4",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "visual-goals",
+      "pdf_page": 5,
+      "file": "fig-02-visual-goals.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.09450165698606706,
+        0.9113755636041098,
+        0.5960873748351923
+      ],
+      "crop_pdf_points": [
+        54.72,
+        79.56,
+        542.52,
+        501.84
+      ],
+      "crop_pixels": [
+        152,
+        221,
+        1507,
+        1394
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        1173
+      ],
+      "sha256": "c6ebfec625dfdfffba321ac9b79c7713dc3ebf39ca342e3108179ae64f9d170d",
+      "original_caption_source": "Figure 2, PDF page 5",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "data",
+      "pdf_page": 6,
+      "file": "fig-03-data.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.5832590956063144,
+        0.9113755636041098,
+        0.8834408295620568
+      ],
+      "crop_pdf_points": [
+        54.72,
+        491.04,
+        542.52,
+        743.76
+      ],
+      "crop_pixels": [
+        152,
+        1364,
+        1507,
+        2066
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        702
+      ],
+      "sha256": "6341212e33c73d336f8e04470be8097fab0232905e3460053faff091c9052d28",
+      "original_caption_source": "Figure 3, PDF page 6",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 20",
+      "role": "whole-body-controller",
+      "pdf_page": 21,
+      "file": "fig-20-whole-body-controller.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.09621209421658411,
+        0.9113755636041098,
+        0.42760930762926275
+      ],
+      "crop_pdf_points": [
+        54.72,
+        81.0,
+        542.52,
+        360.0
+      ],
+      "crop_pixels": [
+        152,
+        225,
+        1507,
+        1000
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        775
+      ],
+      "sha256": "744253ae1f2646c86237075522d6a5cff30838428cd89f201e18d585d2d6133d",
+      "original_caption_source": "Figure 20, PDF page 21",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 22",
+      "role": "flow-policy",
+      "pdf_page": 26,
+      "file": "fig-22-flow-policy.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.09835014075473042,
+        0.9113755636041098,
+        0.4554039126251648
+      ],
+      "crop_pdf_points": [
+        54.72,
+        82.8,
+        542.52,
+        383.4
+      ],
+      "crop_pixels": [
+        152,
+        230,
+        1507,
+        1065
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        835
+      ],
+      "sha256": "58bf235549663d8686d77c3a44dbe72258fef09a8f05c9bc4f5a28e8a1660533",
+      "original_caption_source": "Figure 22, PDF page 26",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 23",
+      "role": "autoregressive",
+      "pdf_page": 27,
+      "file": "fig-23-autoregressive.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.6016462958343727,
+        0.9113755636041098,
+        0.807326372804048
+      ],
+      "crop_pdf_points": [
+        54.72,
+        506.52,
+        542.52,
+        679.68
+      ],
+      "crop_pixels": [
+        152,
+        1407,
+        1507,
+        1888
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        481
+      ],
+      "sha256": "ca22ee138fba84fd1aef19f7ce0bb6c637abdcb168cbe70433b9cbdc74d7ac96",
+      "original_caption_source": "Figure 23, PDF page 27",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 28",
+      "role": "retokenization",
+      "pdf_page": 32,
+      "file": "fig-28-retokenization.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.4408651961657699,
+        0.9113755636041098,
+        0.7260806043544881
+      ],
+      "crop_pdf_points": [
+        54.72,
+        371.16,
+        542.52,
+        611.28
+      ],
+      "crop_pixels": [
+        152,
+        1031,
+        1507,
+        1698
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        667
+      ],
+      "sha256": "422e793f50a5bdf40010e5a806b35d7ae95fe6989348bd7563545edb34212f9f",
+      "original_caption_source": "Figure 28, PDF page 32",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 32",
+      "role": "system-2",
+      "pdf_page": 37,
+      "file": "fig-32-system-2.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.09450165698606706,
+        0.9113755636041098,
+        0.3908349071731462
+      ],
+      "crop_pdf_points": [
+        54.72,
+        79.56,
+        542.52,
+        329.04
+      ],
+      "crop_pixels": [
+        152,
+        221,
+        1507,
+        914
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        693
+      ],
+      "sha256": "6d82a45a20680c2271d0d439d187de9ea6c79908e6dcff4feb3751ae7b87cd0a",
+      "original_caption_source": "Figure 32, PDF page 37",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 33",
+      "role": "grpo",
+      "pdf_page": 38,
+      "file": "fig-33-grpo.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.6388483055981186,
+        0.9113755636041098,
+        0.8667640665645157
+      ],
+      "crop_pdf_points": [
+        54.72,
+        537.84,
+        542.52,
+        729.72
+      ],
+      "crop_pixels": [
+        152,
+        1494,
+        1507,
+        2027
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        533
+      ],
+      "sha256": "38c92200ef324fd90876d1c87ff151f2c084262db4dfa131283dfcf2ea0c9f10",
+      "original_caption_source": "Figure 33, PDF page 38",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 65",
+      "role": "deployment",
+      "pdf_page": 113,
+      "file": "fig-65-deployment.png",
+      "crop_normalized": [
+        0.09192374629583588,
+        0.45925239639382814,
+        0.9113755636041098,
+        0.7017068738196202
+      ],
+      "crop_pdf_points": [
+        54.72,
+        386.64,
+        542.52,
+        590.76
+      ],
+      "crop_pixels": [
+        152,
+        1074,
+        1507,
+        1641
+      ],
+      "dpi": 200,
+      "size_px": [
+        1355,
+        567
+      ],
+      "sha256": "269390a9a3a99b7c11f4469a01ff121da65c25416cb637d90a3255c944c25ac7",
+      "original_caption_source": "Figure 65, PDF page 113",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    }
+  ],
+  "source_document": "https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf"
+}

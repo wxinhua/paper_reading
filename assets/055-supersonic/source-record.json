@@ -1,0 +1,17 @@
+{
+  "title": "SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation",
+  "version": "NVIDIA technical report v0, 2026-12-18",
+  "authors": "Zhengyi Luo, Jinhyung Park, Fernando Castañeda, Chenran Li, Qingwei Ben, Ye Yuan, Tingwu Wang, Zhenhao Zhou, Xueting Li, David Sami, Jingbo Wang, Yu Lei, Zi-Ang Cao, Zi Wang, Dvij Kalaria, Mengchao Zhang, David Minor, Xianghui Xie, Aryan Mangla, Hanwen Wang, Tianyi Xie, Yan Chang, Yuchen Deng, Fengyuan Hu, Umar Iqbal, Eugene Jeong, Jan Kautz, Yitang Li, Edy Lim, Chirag Majithia, Soha Pouya, Yun Qian, Guanzhi Wang, Jing Wang, Haoyang Weng, Sam Wu, Mengda Xu, Shenli Yuan, Simon Yuen, Ruijie Zheng, Linxi “Jim” Fan, Yuke Zhu",
+  "project": "https://nvlabs.github.io/SuperSONIC/",
+  "source_url": "https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf",
+  "pages": 123,
+  "sha256": "7358bbd6c80f59ff8cad1abb6d2adcfb90e3378b31e44441eaf6965cfa85687b",
+  "checked_on": "2026-12-21",
+  "author_code_executed": false,
+  "review": [
+    "Sections 4.2, 5.4, Appendix D.3 distinguish reference-conditioned System 0 from System 1 supervision.",
+    "Table 3 ablates EEF input at test time on training clips. Table 7 allows two retries. Table 11 uses a reduced set of 30 objects.",
+    "Figure 3 includes 170.5 hours of interactive control and recovery in the policy total."
+  ],
+  "source_document": "https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf"
+}
