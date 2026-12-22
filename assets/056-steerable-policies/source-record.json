@@ -1,0 +1,17 @@
+{
+  "title": "Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control",
+  "version": "arXiv:2602.13193v3, 2026-04-06",
+  "authors": "William Chen, Jagdeep Singh Bhatia, Catherine Glossop, Nikhil Mathihalli, Ria Doshi, Andy Tang, Danny Driess, Karl Pertsch, Sergey Levine",
+  "project": "https://steerable-policies.github.io/",
+  "source_url": "https://arxiv.org/pdf/2602.13193v3",
+  "pages": 29,
+  "sha256": "ca75d220442b11cd03e729c743704b0c11662e5d08f126c4375ec794a73f8811",
+  "checked_on": "2026-12-22",
+  "author_code_executed": false,
+  "review": [
+    "Tables I and II report success and rubric-based progress on different real-robot task suites.",
+    "Section V and Appendix B use distinct high-level models at 5 and 20 environment step intervals. The ICL prompt includes rules for switching command styles.",
+    "Appendix F describes training on randomly sampled instructions. Appendix B excludes gripper traces from the final off-the-shelf high-level interface."
+  ],
+  "source_document": "https://arxiv.org/pdf/2602.13193v3"
+}

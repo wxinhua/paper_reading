@@ -1,0 +1,353 @@
+{
+  "paper_id": "056",
+  "title": "Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control",
+  "source_url": "https://arxiv.org/pdf/2602.13193v3",
+  "source_version": "arXiv:2602.13193v3, 2026-04-06",
+  "source_sha256": "ca75d220442b11cd03e729c743704b0c11662e5d08f126c4375ec794a73f8811",
+  "source_pages": 29,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-22",
+  "extraction": "Poppler crop of original PDF with caption, no redrawing",
+  "attribution": {
+    "authors": "William Chen, Jagdeep Singh Bhatia, Catherine Glossop, Nikhil Mathihalli, Ria Doshi, Andy Tang, Danny Driess, Karl Pertsch, Sergey Levine",
+    "paper": "https://arxiv.org/pdf/2602.13193v3",
+    "publication_license_record": "https://creativecommons.org/licenses/by/4.0/",
+    "change": "Figure and original caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.07006535947712418,
+        0.21414141414141413,
+        0.9328104575163398,
+        0.4921212121212121
+      ],
+      "crop_pdf_points": [
+        42.88,
+        169.6,
+        570.88,
+        389.76
+      ],
+      "crop_pixels": [
+        134,
+        530,
+        1784,
+        1218
+      ],
+      "dpi": 225,
+      "size_px": [
+        1650,
+        688
+      ],
+      "sha256": "33b28fcda341f88b03f47bb1ddaaa225d8adeca8f65049ab1c433e2148e47fa6",
+      "original_caption_source": "Figure 1, PDF page 1",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "control-loop",
+      "pdf_page": 3,
+      "file": "fig-02-control-loop.png",
+      "crop_normalized": [
+        0.07215686274509803,
+        0.06343434343434344,
+        0.4972549019607843,
+        0.2509090909090909
+      ],
+      "crop_pdf_points": [
+        44.16,
+        50.24,
+        304.32,
+        198.72
+      ],
+      "crop_pixels": [
+        138,
+        157,
+        951,
+        621
+      ],
+      "dpi": 225,
+      "size_px": [
+        813,
+        464
+      ],
+      "sha256": "9598d4be0d835d1ea64b9ad2f61a554689bd0316fbc4fc492950f79e37fc9fc1",
+      "original_caption_source": "Figure 2, PDF page 3",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "annotations",
+      "pdf_page": 4,
+      "file": "fig-03-annotations.png",
+      "crop_normalized": [
+        0.07215686274509803,
+        0.0602020202020202,
+        0.4972549019607843,
+        0.43797979797979797
+      ],
+      "crop_pdf_points": [
+        44.16,
+        47.68,
+        304.32,
+        346.88
+      ],
+      "crop_pixels": [
+        138,
+        149,
+        951,
+        1084
+      ],
+      "dpi": 225,
+      "size_px": [
+        813,
+        935
+      ],
+      "sha256": "1d5d795b5d8a6f6d6c3438d9ca71466962f57200a7bd816c90e07243dda5e02b",
+      "original_caption_source": "Figure 3, PDF page 4",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "high-level-policies",
+      "pdf_page": 4,
+      "file": "fig-04-high-level-policies.png",
+      "crop_normalized": [
+        0.5030065359477124,
+        0.0602020202020202,
+        0.930718954248366,
+        0.3587878787878788
+      ],
+      "crop_pdf_points": [
+        307.84,
+        47.68,
+        569.6,
+        284.16
+      ],
+      "crop_pixels": [
+        962,
+        149,
+        1780,
+        888
+      ],
+      "dpi": 225,
+      "size_px": [
+        818,
+        739
+      ],
+      "sha256": "b4c800b8d9f07e88b6748e65ef756d681f1f4d700eb0659b8986284df2e3a551",
+      "original_caption_source": "Figure 4, PDF page 4",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "human-steering",
+      "pdf_page": 6,
+      "file": "fig-06-human-steering.png",
+      "crop_normalized": [
+        0.07215686274509803,
+        0.3696969696969697,
+        0.4972549019607843,
+        0.6872727272727274
+      ],
+      "crop_pdf_points": [
+        44.16,
+        292.8,
+        304.32,
+        544.32
+      ],
+      "crop_pixels": [
+        138,
+        915,
+        951,
+        1701
+      ],
+      "dpi": 225,
+      "size_px": [
+        813,
+        786
+      ],
+      "sha256": "3e6bb6b39837b77a1cf3a6b553c8314cf75e3c0dd0a9a023d9b2ee53ed4b303c",
+      "original_caption_source": "Figure 6, PDF page 6",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 7",
+      "role": "reasoner-results",
+      "pdf_page": 7,
+      "file": "fig-07-reasoner-results.png",
+      "crop_normalized": [
+        0.07215686274509803,
+        0.06666666666666667,
+        0.930718954248366,
+        0.28404040404040404
+      ],
+      "crop_pdf_points": [
+        44.16,
+        52.8,
+        569.6,
+        224.96
+      ],
+      "crop_pixels": [
+        138,
+        165,
+        1780,
+        703
+      ],
+      "dpi": 225,
+      "size_px": [
+        1642,
+        538
+      ],
+      "sha256": "519565b7dcbf8fba4a2a075ea725b62688e4f66d80bc07c3b075cebebe5c7b74",
+      "original_caption_source": "Figure 7, PDF page 7",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 8",
+      "role": "icl-progress",
+      "pdf_page": 7,
+      "file": "fig-08-icl-progress.png",
+      "crop_normalized": [
+        0.07215686274509803,
+        0.28565656565656566,
+        0.930718954248366,
+        0.4824242424242424
+      ],
+      "crop_pdf_points": [
+        44.16,
+        226.24,
+        569.6,
+        382.08
+      ],
+      "crop_pixels": [
+        138,
+        707,
+        1780,
+        1194
+      ],
+      "dpi": 225,
+      "size_px": [
+        1642,
+        487
+      ],
+      "sha256": "fab7e600376c3856904e66e1edb6608d3dd3a808c017c4625483551f925b8e2a",
+      "original_caption_source": "Figure 8, PDF page 7",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 9",
+      "role": "in-context-examples",
+      "pdf_page": 8,
+      "file": "fig-09-in-context-examples.png",
+      "crop_normalized": [
+        0.07215686274509803,
+        0.0602020202020202,
+        0.4972549019607843,
+        0.6254545454545455
+      ],
+      "crop_pdf_points": [
+        44.16,
+        47.68,
+        304.32,
+        495.36
+      ],
+      "crop_pixels": [
+        138,
+        149,
+        951,
+        1548
+      ],
+      "dpi": 225,
+      "size_px": [
+        813,
+        1399
+      ],
+      "sha256": "e4035e2ce762d3e80bf5559dd1ad5d9b9c5b187ba084d3e04da6f35143c61d10",
+      "original_caption_source": "Figure 9, PDF page 8",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 16",
+      "role": "trained-example",
+      "pdf_page": 23,
+      "file": "fig-16-trained-example.png",
+      "crop_normalized": [
+        0.07215686274509803,
+        0.06505050505050505,
+        0.930718954248366,
+        0.9111111111111111
+      ],
+      "crop_pdf_points": [
+        44.16,
+        51.52,
+        569.6,
+        721.6
+      ],
+      "crop_pixels": [
+        138,
+        161,
+        1780,
+        2255
+      ],
+      "dpi": 225,
+      "size_px": [
+        1642,
+        2094
+      ],
+      "sha256": "3343d1db4fba10589bdb417033af3e59e0c54bb21e28caf0ff6bd268354f2dfa",
+      "original_caption_source": "Figure 16, PDF page 23",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 18",
+      "role": "failure",
+      "pdf_page": 25,
+      "file": "fig-18-failure.png",
+      "crop_normalized": [
+        0.07215686274509803,
+        0.06666666666666667,
+        0.930718954248366,
+        0.9127272727272727
+      ],
+      "crop_pdf_points": [
+        44.16,
+        52.8,
+        569.6,
+        722.88
+      ],
+      "crop_pixels": [
+        138,
+        165,
+        1780,
+        2259
+      ],
+      "dpi": 225,
+      "size_px": [
+        1642,
+        2094
+      ],
+      "sha256": "6bf5dc50f6c174eb72430edf040d286dfde0f43c9ecb2bdc1d1ad3e4b56a2ebe",
+      "original_caption_source": "Figure 18, PDF page 25",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    }
+  ],
+  "source_document": "https://arxiv.org/pdf/2602.13193v3"
+}

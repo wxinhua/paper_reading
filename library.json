@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-22",
   "papers": [
     {
       "id": "001",
@@ -6959,6 +6959,112 @@
       "code_status": {
         "checked_on": "2026-12-21",
         "value": "Official project lists code and tablet app as forthcoming."
+      }
+    },
+    {
+      "id": "056",
+      "short_title": "Steerable Policies",
+      "title": "Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control",
+      "arxiv_id": "2602.13193",
+      "version": "arXiv:2602.13193v3, 2026-04-06",
+      "submitted_on": "2026-02-13",
+      "read_on": "2026-12-22",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "robot-manipulation",
+      "classification_reason": "主要贡献是让 WidowX 低层策略理解多种指令。关联 ICL-VLA，高层使用观测与命令历史选择控制方式。",
+      "note_path": "papers/056-steerable-policies.md",
+      "reader_path": "steerable-policies.html",
+      "library_summary": "给同一段操作标注子任务、方向、目标点和夹爪轨迹。微调高层与可引导 OpenVLA 在真机任务上成功率 84.6%。另一组多步任务中，Gemini 可切换指令时平均进度 84%，只发子任务时为 64%。",
+      "platform": "Bridge WidowX / OpenVLA / π0.5 / Gemini 3.0",
+      "evidence": "real-robot",
+      "tags": [
+        "ICL-VLA",
+        "steerable-policies",
+        "embodied-reasoning",
+        "hierarchical-control",
+        "pixel-grounding",
+        "RSS-2026"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2602.13193v3",
+        "full_text": "https://arxiv.org/pdf/2602.13193v3",
+        "project": "https://steerable-policies.github.io/",
+        "proceedings": "https://roboticsproceedings.org/rss22/p074.html",
+        "paper_license": "https://creativecommons.org/licenses/by/4.0/",
+        "code": "https://github.com/steerable-policies/steerable-policies-bridge",
+        "model": "https://huggingface.co/Embodied-CoT/steerable-policy-openvla-7b-bridge",
+        "dataset": "https://huggingface.co/datasets/Embodied-CoT/steering_features_bridge",
+        "pages": 29,
+        "sha256": "ca75d220442b11cd03e729c743704b0c11662e5d08f126c4375ec794a73f8811",
+        "source_record": "assets/056-steerable-policies/source-record.json"
+      },
+      "figures_manifest": "assets/056-steerable-policies/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/056-steerable-policies/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "control-loop",
+          "page": 3,
+          "path": "assets/056-steerable-policies/fig-02-control-loop.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "annotations",
+          "page": 4,
+          "path": "assets/056-steerable-policies/fig-03-annotations.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "high-level-policies",
+          "page": 4,
+          "path": "assets/056-steerable-policies/fig-04-high-level-policies.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "human-steering",
+          "page": 6,
+          "path": "assets/056-steerable-policies/fig-06-human-steering.png"
+        },
+        {
+          "figure": "Figure 7",
+          "role": "reasoner-results",
+          "page": 7,
+          "path": "assets/056-steerable-policies/fig-07-reasoner-results.png"
+        },
+        {
+          "figure": "Figure 8",
+          "role": "icl-progress",
+          "page": 7,
+          "path": "assets/056-steerable-policies/fig-08-icl-progress.png"
+        },
+        {
+          "figure": "Figure 9",
+          "role": "in-context-examples",
+          "page": 8,
+          "path": "assets/056-steerable-policies/fig-09-in-context-examples.png"
+        },
+        {
+          "figure": "Figure 16",
+          "role": "trained-example",
+          "page": 23,
+          "path": "assets/056-steerable-policies/fig-16-trained-example.png"
+        },
+        {
+          "figure": "Figure 18",
+          "role": "failure",
+          "page": 25,
+          "path": "assets/056-steerable-policies/fig-18-failure.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-22",
+        "value": "Bridge code, OpenVLA 7B steering model and Bridge annotations linked on official website. No code executed."
       }
     }
   ],
