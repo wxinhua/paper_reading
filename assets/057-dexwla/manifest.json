@@ -1,0 +1,419 @@
+{
+  "paper_id": "057",
+  "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+  "source_url": "https://arxiv.org/pdf/2612.35449v1",
+  "source_version": "arXiv:2612.35449v1, 2026-12-21",
+  "source_sha256": "27ebad33ccb8055ffc54988f3318a2fa06482c61dde134a928886c9edd2d189d",
+  "source_pages": 54,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-23",
+  "extraction": "Poppler crop of original PDF with caption, no redrawing",
+  "attribution": {
+    "authors": "Shuai Chen, Yiming Chen, Yiyang Chen, Zhongxi Chen, Zhijie Deng, Xiaoyang Du, Haotian He, Xiao Huang, Jiachun Jin, Jiacheng Li, Yaping Li, Zhanhui Lin, Xiangcheng Liu, Zhihong Liu, Haonan Wang, Yiqing Wang, Xiaoqian Wu, Ziheng Xi, Xiao Xia, Wei Xiao, Congsheng Xu, Yi Yang, Mingzhe Ye, Wenchao Yue, Qi Zhang, Zhisheng Zheng, Jianbo Zhou, Zetong Zhou",
+    "paper": "https://arxiv.org/pdf/2612.35449v1",
+    "publication_license_record": "https://creativecommons.org/licenses/by/4.0/",
+    "change": "Figure and original caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 2,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.44295900178253117
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        350.8235294117647
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        994
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        795
+      ],
+      "sha256": "e70cc2d1acf3e33d4af5b5b0449f920bbdb24d8de3f8b0d4dec16f32c0e101d1",
+      "original_caption_source": "Figure 1, PDF page 2",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "data",
+      "pdf_page": 6,
+      "file": "fig-04-data.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.5204991087344029
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        412.2352941176471
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        1168
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        969
+      ],
+      "sha256": "d1e0c31ad8c1deb6d16900557bee762528020c78afef4c95c0529e872e5458cb",
+      "original_caption_source": "Figure 4, PDF page 6",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "captions",
+      "pdf_page": 7,
+      "file": "fig-05-captions.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.5285204991087343
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        418.5882352941176
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        1186
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        987
+      ],
+      "sha256": "c6a6fb75a838828cf98f3401d0251119a84b113e9f5df748652aa351e09f46aa",
+      "original_caption_source": "Figure 5, PDF page 7",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 7",
+      "role": "architecture",
+      "pdf_page": 9,
+      "file": "fig-07-architecture.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.5017825311942959
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        397.4117647058824
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        1126
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        927
+      ],
+      "sha256": "de424fab3c88ac4a432840332544d9018d1255c9aa8a580a3822ebcfd4ea1621",
+      "original_caption_source": "Figure 7, PDF page 9",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 8",
+      "role": "harness",
+      "pdf_page": 14,
+      "file": "fig-08-harness.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.4906417112299465
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        388.5882352941176
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        1101
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        902
+      ],
+      "sha256": "89ab5832ed8d1e913300edcb38d15b6863a4f7ef01f5952020c29640bd25ca66",
+      "original_caption_source": "Figure 8, PDF page 14",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 10",
+      "role": "scaling",
+      "pdf_page": 17,
+      "file": "fig-10-scaling.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.7112299465240641
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        563.2941176470588
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        1596
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        1397
+      ],
+      "sha256": "715f702f42753499485c4502e2cfca465198d0a5525384dad2f4d85e2140422a",
+      "original_caption_source": "Figure 10, PDF page 17",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 15",
+      "role": "blind",
+      "pdf_page": 24,
+      "file": "fig-15-blind.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.6140819964349377
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        486.3529411764706
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        1378
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        1179
+      ],
+      "sha256": "7e4787951f180e4cdee1e4d8e233a11713116715a2af356b47fb2c184394a1f3",
+      "original_caption_source": "Figure 15, PDF page 24",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 20",
+      "role": "sala",
+      "pdf_page": 38,
+      "file": "fig-20-sala.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.5017825311942959,
+        0.9019607843137255,
+        0.8921568627450981
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        397.4117647058824,
+        552.0,
+        706.5882352941177
+      ],
+      "crop_pixels": [
+        171,
+        1126,
+        1564,
+        2002
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        876
+      ],
+      "sha256": "9f51f52d57eb5728fc4f451db388cbc46589259dcf06a2dad6bcd32f4d96e711",
+      "original_caption_source": "Figure 20, PDF page 38",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 21",
+      "role": "contact",
+      "pdf_page": 39,
+      "file": "fig-21-contact.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.482620320855615
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        382.2352941176471
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        1083
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        884
+      ],
+      "sha256": "f77932917cefbbb2dcd6ed15f22e6883c661bdda68d22f7ae9d324af5966d948",
+      "original_caption_source": "Figure 21, PDF page 39",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 22",
+      "role": "attention",
+      "pdf_page": 41,
+      "file": "fig-22-attention.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.47950089126559714
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        379.7647058823529
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        1076
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        877
+      ],
+      "sha256": "7d5bb72a40d1fee30c6e7bee34ac4556c317249d217156d0e9d8f019af08f6f8",
+      "original_caption_source": "Figure 22, PDF page 41",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 25",
+      "role": "real",
+      "pdf_page": 45,
+      "file": "fig-25-real.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.20008912655971478,
+        0.9019607843137255,
+        0.7807486631016043
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        158.47058823529412,
+        552.0,
+        618.3529411764706
+      ],
+      "crop_pixels": [
+        171,
+        449,
+        1564,
+        1752
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        1303
+      ],
+      "sha256": "98de717ca92c26d3c68f2dcb7d1f356cab5304e965d79bd61c12efca91a0869c",
+      "original_caption_source": "Figure 25, PDF page 45",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 34",
+      "role": "recovery",
+      "pdf_page": 54,
+      "file": "fig-34-recovery.png",
+      "crop_normalized": [
+        0.0986159169550173,
+        0.08868092691622104,
+        0.9019607843137255,
+        0.31907308377896615
+      ],
+      "crop_pdf_points": [
+        60.35294117647059,
+        70.23529411764706,
+        552.0,
+        252.7058823529412
+      ],
+      "crop_pixels": [
+        171,
+        199,
+        1564,
+        716
+      ],
+      "dpi": 204,
+      "size_px": [
+        1393,
+        517
+      ],
+      "sha256": "b99e56be97c912424e99b0f5a3352ad6f47ca45f77870cc24dedbab619378d12",
+      "original_caption_source": "Figure 34, PDF page 54",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    }
+  ],
+  "source_document": "https://arxiv.org/pdf/2612.35449v1"
+}

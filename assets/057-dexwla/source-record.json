@@ -1,0 +1,18 @@
+{
+  "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+  "version": "arXiv:2612.35449v1, 2026-12-21",
+  "authors": "Shuai Chen, Yiming Chen, Yiyang Chen, Zhongxi Chen, Zhijie Deng, Xiaoyang Du, Haotian He, Xiao Huang, Jiachun Jin, Jiacheng Li, Yaping Li, Zhanhui Lin, Xiangcheng Liu, Zhihong Liu, Haonan Wang, Yiqing Wang, Xiaoqian Wu, Ziheng Xi, Xiao Xia, Wei Xiao, Congsheng Xu, Yi Yang, Mingzhe Ye, Wenchao Yue, Qi Zhang, Zhisheng Zheng, Jianbo Zhou, Zetong Zhou",
+  "project": "https://dexwla.github.io/",
+  "source_url": "https://arxiv.org/pdf/2612.35449v1",
+  "pages": 54,
+  "sha256": "27ebad33ccb8055ffc54988f3318a2fa06482c61dde134a928886c9edd2d189d",
+  "checked_on": "2026-12-23",
+  "author_code_executed": false,
+  "review": [
+    "Section 3.2 and Figure 6 separate collected and filtered data hours.",
+    "Appendix C.1 and Table 5 distinguish latent action targets from masked continuous supervision.",
+    "Figure 10c compares gains in matched simulation. Table 2 measures real-world zero-shot success. Figure 25 uses single-task fine-tuning.",
+    "Appendix H reports simulated puzzle recovery. Table 3 and Appendix E.5 distinguish data volume from the sampling ratio."
+  ],
+  "source_document": "https://arxiv.org/pdf/2612.35449v1"
+}

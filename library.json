@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-23",
   "papers": [
     {
       "id": "001",
@@ -7065,6 +7065,122 @@
       "code_status": {
         "checked_on": "2026-12-22",
         "value": "Bridge code, OpenVLA 7B steering model and Bridge annotations linked on official website. No code executed."
+      }
+    },
+    {
+      "id": "057",
+      "short_title": "DexWLA",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "arxiv_id": "2612.35449",
+      "version": "arXiv:2612.35449v1, 2026-12-21",
+      "submitted_on": "2026-12-21",
+      "read_on": "2026-12-23",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "robot-manipulation",
+      "classification_reason": "以双臂灵巧操作、视触觉反馈与高层纠错为核心。真机为轮式人形平台，主要实验考查手臂与手指操作。",
+      "note_path": "papers/057-dexwla.md",
+      "reader_path": "dexwla.html",
+      "library_summary": "人类视频同时提供重定向后的手部轨迹和 SALA 潜动作监督。配对仿真中，灵巧手与夹爪分别提升 12.1 和 5.1 个百分点。Sharpa North 真机免专项微调成功 65/100，六项接触任务分别微调后成功 83/120。",
+      "platform": "Sharpa North / W01 / D01 / GR-1 / Panda",
+      "evidence": "simulation-and-real-robot",
+      "tags": [
+        "DexWLA",
+        "SALA",
+        "egocentric-video",
+        "dexterous-manipulation",
+        "visuotactile",
+        "hierarchical-control",
+        "world-model",
+        "latent-action"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2612.35449v1",
+        "full_text": "https://arxiv.org/pdf/2612.35449v1",
+        "project": "https://dexwla.github.io/",
+        "paper_license": "https://creativecommons.org/licenses/by/4.0/",
+        "pages": 54,
+        "sha256": "27ebad33ccb8055ffc54988f3318a2fa06482c61dde134a928886c9edd2d189d",
+        "source_record": "assets/057-dexwla/source-record.json"
+      },
+      "figures_manifest": "assets/057-dexwla/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 2,
+          "path": "assets/057-dexwla/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "data",
+          "page": 6,
+          "path": "assets/057-dexwla/fig-04-data.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "captions",
+          "page": 7,
+          "path": "assets/057-dexwla/fig-05-captions.png"
+        },
+        {
+          "figure": "Figure 7",
+          "role": "architecture",
+          "page": 9,
+          "path": "assets/057-dexwla/fig-07-architecture.png"
+        },
+        {
+          "figure": "Figure 8",
+          "role": "harness",
+          "page": 14,
+          "path": "assets/057-dexwla/fig-08-harness.png"
+        },
+        {
+          "figure": "Figure 10",
+          "role": "scaling",
+          "page": 17,
+          "path": "assets/057-dexwla/fig-10-scaling.png"
+        },
+        {
+          "figure": "Figure 15",
+          "role": "blind",
+          "page": 24,
+          "path": "assets/057-dexwla/fig-15-blind.png"
+        },
+        {
+          "figure": "Figure 20",
+          "role": "sala",
+          "page": 38,
+          "path": "assets/057-dexwla/fig-20-sala.png"
+        },
+        {
+          "figure": "Figure 21",
+          "role": "contact",
+          "page": 39,
+          "path": "assets/057-dexwla/fig-21-contact.png"
+        },
+        {
+          "figure": "Figure 22",
+          "role": "attention",
+          "page": 41,
+          "path": "assets/057-dexwla/fig-22-attention.png"
+        },
+        {
+          "figure": "Figure 25",
+          "role": "real",
+          "page": 45,
+          "path": "assets/057-dexwla/fig-25-real.png"
+        },
+        {
+          "figure": "Figure 34",
+          "role": "recovery",
+          "page": 54,
+          "path": "assets/057-dexwla/fig-34-recovery.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-23",
+        "value": "Official project page shows Coming soon. No code or model link confirmed there. No code executed."
       }
     }
   ],
