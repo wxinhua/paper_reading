@@ -1,0 +1,254 @@
+{
+  "paper_id": "058",
+  "title": "Relation-Mediated Attention for Cross-Modal Information Transfer",
+  "source_url": "https://arxiv.org/pdf/2612.04108v2",
+  "source_version": "arXiv:2612.04108v2, 2026-12-13",
+  "source_sha256": "a29054edefb5a2e7db94edfc8d2e6c3e08ddc37ae88f00253b78019f378acfc2",
+  "source_pages": 22,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-24",
+  "extraction": "Poppler crop of original PDF with caption, no redrawing",
+  "attribution": {
+    "authors": "Baolong Gao, Yuhan Dong, Fuchun Sun, Yikai Wang",
+    "paper": "https://arxiv.org/pdf/2612.04108v2",
+    "publication_license_record": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "change": "Figure and original caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 2,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.0799205758252668,
+        0.08093594169543537,
+        0.9203276247207745,
+        0.5841963943229767
+      ],
+      "crop_pdf_points": [
+        48.91139240506329,
+        64.10126582278481,
+        563.2405063291139,
+        462.6835443037975
+      ],
+      "crop_pixels": [
+        161,
+        211,
+        1854,
+        1523
+      ],
+      "dpi": 237,
+      "size_px": [
+        1693,
+        1312
+      ],
+      "sha256": "3ede7f1378ae1587a9202580783b89ed84489f4291f7124b1bb1ec5850307c5c",
+      "original_caption_source": "Figure 1, PDF page 2",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "method",
+      "pdf_page": 4,
+      "file": "fig-02-method.png",
+      "crop_normalized": [
+        0.0799205758252668,
+        0.08093594169543537,
+        0.9203276247207745,
+        0.5634829305715382
+      ],
+      "crop_pdf_points": [
+        48.91139240506329,
+        64.10126582278481,
+        563.2405063291139,
+        446.27848101265823
+      ],
+      "crop_pixels": [
+        161,
+        211,
+        1854,
+        1469
+      ],
+      "dpi": 237,
+      "size_px": [
+        1693,
+        1258
+      ],
+      "sha256": "9f585045174a24389334af84fbac2b0bea13c66be013f83a6e62903d400478ec",
+      "original_caption_source": "Figure 2, PDF page 4",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "hypothesis",
+      "pdf_page": 6,
+      "file": "fig-03-hypothesis.png",
+      "crop_normalized": [
+        0.509307520476545,
+        0.5492903720751822,
+        0.9183420203524447,
+        0.8523206751054853
+      ],
+      "crop_pdf_points": [
+        311.69620253164555,
+        435.0379746835443,
+        562.0253164556962,
+        675.0379746835443
+      ],
+      "crop_pixels": [
+        1026,
+        1432,
+        1850,
+        2222
+      ],
+      "dpi": 237,
+      "size_px": [
+        824,
+        790
+      ],
+      "sha256": "2dd4e40e2223dcda979a23005f84219728173ee683de5856d9935aebd38ec99d",
+      "original_caption_source": "Figure 3, PDF page 6",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "readout",
+      "pdf_page": 7,
+      "file": "fig-04-readout.png",
+      "crop_normalized": [
+        0.08240258128567883,
+        0.07786728039892597,
+        0.49491188880615533,
+        0.3601841196777906
+      ],
+      "crop_pdf_points": [
+        50.43037974683544,
+        61.67088607594937,
+        302.88607594936707,
+        285.26582278481015
+      ],
+      "crop_pixels": [
+        166,
+        203,
+        997,
+        939
+      ],
+      "dpi": 237,
+      "size_px": [
+        831,
+        736
+      ],
+      "sha256": "63113a658a67b36e2af02758171673bac3e23855377e32a17fef7d368df6b43e",
+      "original_caption_source": "Figure 4, PDF page 7",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "hammer",
+      "pdf_page": 14,
+      "file": "fig-06-hammer.png",
+      "crop_normalized": [
+        0.09878381732439812,
+        0.34906022247794405,
+        0.9019607843137255,
+        0.7633294975067128
+      ],
+      "crop_pdf_points": [
+        60.45569620253165,
+        276.45569620253167,
+        552.0,
+        604.5569620253165
+      ],
+      "crop_pixels": [
+        199,
+        910,
+        1817,
+        1990
+      ],
+      "dpi": 237,
+      "size_px": [
+        1618,
+        1080
+      ],
+      "sha256": "57bc32e06bbdc55c2e4b825bd799ac4280f695effa205fd3d2754169c7686b18",
+      "original_caption_source": "Figure 6, PDF page 14",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 7",
+      "role": "bottle",
+      "pdf_page": 15,
+      "file": "fig-07-bottle.png",
+      "crop_normalized": [
+        0.09878381732439812,
+        0.07940161104718067,
+        0.9019607843137255,
+        0.49827387802071343
+      ],
+      "crop_pdf_points": [
+        60.45569620253165,
+        62.88607594936709,
+        552.0,
+        394.63291139240505
+      ],
+      "crop_pixels": [
+        199,
+        207,
+        1817,
+        1299
+      ],
+      "dpi": 237,
+      "size_px": [
+        1618,
+        1092
+      ],
+      "sha256": "c79b63d76f1ae686ce11f8a49f6d7feea307287c24703862a76261a3cf7e9901",
+      "original_caption_source": "Figure 7, PDF page 15",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 10",
+      "role": "training",
+      "pdf_page": 18,
+      "file": "fig-10-training.png",
+      "crop_normalized": [
+        0.09878381732439812,
+        0.23667050249328728,
+        0.9019607843137255,
+        0.5174530111238972
+      ],
+      "crop_pdf_points": [
+        60.45569620253165,
+        187.44303797468353,
+        552.0,
+        409.82278481012656
+      ],
+      "crop_pixels": [
+        199,
+        617,
+        1817,
+        1349
+      ],
+      "dpi": 237,
+      "size_px": [
+        1618,
+        732
+      ],
+      "sha256": "8013b479bf1db1a3e22f9d7643bc9a6c28d570dec4bc0562879e90ffacb1e40d",
+      "original_caption_source": "Figure 10, PDF page 18",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    }
+  ],
+  "source_document": "https://arxiv.org/pdf/2612.04108v2"
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-24",
   "papers": [
     {
       "id": "001",
@@ -7181,6 +7181,93 @@
       "code_status": {
         "checked_on": "2026-12-23",
         "value": "Official project page shows Coming soon. No code or model link confirmed there. No code executed."
+      }
+    },
+    {
+      "id": "058",
+      "short_title": "RMA",
+      "title": "Relation-Mediated Attention for Cross-Modal Information Transfer",
+      "arxiv_id": "2612.04108",
+      "version": "arXiv:2612.04108v2, 2026-12-13",
+      "submitted_on": "2026-12-02",
+      "read_on": "2026-12-24",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "robot-manipulation",
+      "classification_reason": "跨模态注意力通用方法，按机器人操作中的视觉、触觉与动作融合归类。",
+      "note_path": "papers/058-rma.md",
+      "reader_path": "rma.html",
+      "library_summary": "动作查询可以直接读取两个时刻的视觉对应关系。Δ-RoPE 编码跨度和锚点。ME-Dex 仿真中，让触觉先读取视觉关系，LateQ 提高 8.34 个百分点，EarlyQ 降低 4.28 个百分点。",
+      "platform": "FastWAM / ME-Dex / FlowWAM / MMAudio / Pose2Motion",
+      "evidence": "simulation-and-offline",
+      "tags": [
+        "RMA",
+        "Δ-RoPE",
+        "cross-modal-attention",
+        "vision-touch-action",
+        "FastWAM",
+        "ME-Dex",
+        "world-action-model"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2612.04108v2",
+        "full_text": "https://arxiv.org/pdf/2612.04108v2",
+        "project": "https://gaobl1024.github.io/RMA/",
+        "paper_license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "code": "https://github.com/GaoBL1024/Relation-Mediated_Attention",
+        "model": "https://huggingface.co/Gaobl/RMA-weights/tree/main",
+        "pages": 22,
+        "sha256": "a29054edefb5a2e7db94edfc8d2e6c3e08ddc37ae88f00253b78019f378acfc2",
+        "source_record": "assets/058-rma/source-record.json"
+      },
+      "figures_manifest": "assets/058-rma/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 2,
+          "path": "assets/058-rma/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "method",
+          "page": 4,
+          "path": "assets/058-rma/fig-02-method.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "hypothesis",
+          "page": 6,
+          "path": "assets/058-rma/fig-03-hypothesis.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "readout",
+          "page": 7,
+          "path": "assets/058-rma/fig-04-readout.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "hammer",
+          "page": 14,
+          "path": "assets/058-rma/fig-06-hammer.png"
+        },
+        {
+          "figure": "Figure 7",
+          "role": "bottle",
+          "page": 15,
+          "path": "assets/058-rma/fig-07-bottle.png"
+        },
+        {
+          "figure": "Figure 10",
+          "role": "training",
+          "page": 18,
+          "path": "assets/058-rma/fig-10-training.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-24",
+        "value": "Inspected FastWAM and ME-Dex source at 62184c7. Model link from official project. Weight contents unverified. No author code executed."
       }
     }
   ],

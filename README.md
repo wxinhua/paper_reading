@@ -4,7 +4,7 @@
 
 **[在线阅读目录](https://wxinhua.github.io/paper_reading/)** · [统一笔记模板](template.md) · [维护说明](CONTRIBUTING.md)
 
-当前共 **57 篇**，保存 **236 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
+当前共 **58 篇**，保存 **243 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
 
 ## 分类
 
@@ -18,7 +18,7 @@
 
 **[ICL-VLA · 5 篇](https://wxinhua.github.io/paper_reading/#category-icl-vla)**：示范上下文条件下的视觉语言动作适应。另有[专题阅读清单](research/icl-vla.md)，不重复计入正式篇数。
 
-**[机器人操作 · 4 篇](https://wxinhua.github.io/paper_reading/#category-robot-manipulation)** 关注机械臂视觉定位、分层控制、灵巧手操作与跨构型学习。
+**[机器人操作 · 5 篇](https://wxinhua.github.io/paper_reading/#category-robot-manipulation)** 关注机械臂视觉定位、分层控制、灵巧手操作、跨模态融合与跨构型学习。
 
 ## 论文笔记
 
@@ -91,6 +91,7 @@
 - 055 · [SuperSONIC · 统一感知与全身控制，跨控制器复用示范](papers/055-supersonic.md)
 - 056 · [Steerable Policies · 用指点、方向和子任务引导机械臂](papers/056-steerable-policies.md)
 - 057 · [DexWLA · 人类视频、触觉与灵巧手纠错](papers/057-dexwla.md)
+- 058 · [RMA · 让动作读取跨时刻的视觉与触觉关系](papers/058-rma.md)
 
 ## 更新方式
 
@@ -116,5 +117,5 @@ python3 tools/build_site.py
 
 论文图片与论文内容的权利归原作者；各笔记和图像记录保留原始出处。论文事实与阅读者判断分开；不同实验协议下的成功率不直接排名。
 
-最后整理：**2026-12-23**。
+最后整理：**2026-12-24**。
 

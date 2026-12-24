@@ -1,0 +1,18 @@
+{
+  "title": "Relation-Mediated Attention for Cross-Modal Information Transfer",
+  "version": "arXiv:2612.04108v2, 2026-12-13",
+  "authors": "Baolong Gao, Yuhan Dong, Fuchun Sun, Yikai Wang",
+  "project": "https://gaobl1024.github.io/RMA/",
+  "source_url": "https://arxiv.org/pdf/2612.04108v2",
+  "pages": 22,
+  "sha256": "a29054edefb5a2e7db94edfc8d2e6c3e08ddc37ae88f00253b78019f378acfc2",
+  "checked_on": "2026-12-24",
+  "author_code_executed": false,
+  "code_commit": "62184c7d89039c1bb9ee8dcbbeb02357df11ded0",
+  "review": [
+    "Table 1 reports best LIBERO runs, while Table 2 reports mean and sample variance over three seeds.",
+    "Table 3 compares each direction with and without the bridge, and includes a native tactile baseline.",
+    "Appendices A, E, G, H and source code were checked for temporal addresses, access masks, initialization, and runtime conditions."
+  ],
+  "source_document": "https://arxiv.org/pdf/2612.04108v2"
+}
