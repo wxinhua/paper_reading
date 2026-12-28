@@ -4,7 +4,7 @@
 
 **[在线阅读目录](https://wxinhua.github.io/paper_reading/)** · [统一笔记模板](template.md) · [维护说明](CONTRIBUTING.md)
 
-当前共 **59 篇**，保存 **252 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
+当前共 **60 篇**，保存 **262 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
 
 ## 分类
 
@@ -18,7 +18,7 @@
 
 **[ICL-VLA · 5 篇](https://wxinhua.github.io/paper_reading/#category-icl-vla)**：示范上下文条件下的视觉语言动作适应。另有[专题阅读清单](research/icl-vla.md)，不重复计入正式篇数。
 
-**[机器人操作 · 5 篇](https://wxinhua.github.io/paper_reading/#category-robot-manipulation)** 关注机械臂视觉定位、分层控制、灵巧手操作、跨模态融合与跨构型学习。
+**[机器人操作 · 6 篇](https://wxinhua.github.io/paper_reading/#category-robot-manipulation)** 关注机械臂视觉定位、分层控制、灵巧手操作、跨模态融合与跨构型学习。
 
 ## 论文笔记
 
@@ -93,6 +93,7 @@
 - 057 · [DexWLA · 人类视频、触觉与灵巧手纠错](papers/057-dexwla.md)
 - 058 · [RMA · 让动作读取跨时刻的视觉与触觉关系](papers/058-rma.md)
 - 059 · [Hi-H2H · 用任务相关的人类动作减少全身策略所需的真机示范](papers/059-hi-h2h.md)
+- 060 · [DM1-Flash · 把文字计划对齐到当前动作，学习跨构型操作与纠错](papers/060-dm1-flash.md)
 
 ## 更新方式
 

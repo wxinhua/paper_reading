@@ -1,0 +1,352 @@
+{
+  "paper_id": "060",
+  "title": "DM1-Flash: Towards Dexterous Intelligence",
+  "source_url": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+  "source_version": "Dexmal Technical Report, released 2026-12-28",
+  "source_sha256": "e1b3d47134a68637ebedc0168dfbc30c531498afecf7f953b1a96b534add8a14",
+  "source_pages": 29,
+  "page_size_points": [
+    595.276,
+    841.89
+  ],
+  "extracted_on": "2026-12-28",
+  "extraction": "Poppler crop of original PDF with caption, no redrawing",
+  "attribution": {
+    "authors": "Dexmal Team",
+    "paper": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+    "change": "Figure and original caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.6017710152157646,
+        0.9014725942251998,
+        0.858782026155436
+      ],
+      "crop_pdf_points": [
+        58.5,
+        506.625,
+        536.625,
+        723.0
+      ],
+      "crop_pixels": [
+        156,
+        1351,
+        1431,
+        1928
+      ],
+      "dpi": 192,
+      "size_px": [
+        1275,
+        577
+      ],
+      "sha256": "cef3279e8f507454dc408031557d5f4e794ba4369b5d7dca1c4f2a58be183b72",
+      "original_caption_source": "Figure 1, PDF page 1",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "annotations",
+      "pdf_page": 5,
+      "file": "fig-02-annotations.png",
+      "crop_normalized": [
+        0.10079358146473233,
+        0.07126821793821046,
+        0.8989527546885815,
+        0.9198054377650287
+      ],
+      "crop_pdf_points": [
+        60.0,
+        60.0,
+        535.125,
+        774.375
+      ],
+      "crop_pixels": [
+        160,
+        160,
+        1427,
+        2065
+      ],
+      "dpi": 192,
+      "size_px": [
+        1267,
+        1905
+      ],
+      "sha256": "bc0bcd9031c06f3af7edce59cbdcff2225c76fd1f7ca295b4c4997d48e4ca7e6",
+      "original_caption_source": "Figure 2, PDF page 5",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "curation",
+      "pdf_page": 7,
+      "file": "fig-03-curation.png",
+      "crop_normalized": [
+        0.10079358146473233,
+        0.06592310159284467,
+        0.8989527546885815,
+        0.3803941132451983
+      ],
+      "crop_pdf_points": [
+        60.0,
+        55.5,
+        535.125,
+        320.25
+      ],
+      "crop_pixels": [
+        160,
+        148,
+        1427,
+        854
+      ],
+      "dpi": 192,
+      "size_px": [
+        1267,
+        706
+      ],
+      "sha256": "83f65f0d8f1994d89f7b75f740c0fdf2859edba8e757b5d958c57831f3de601a",
+      "original_caption_source": "Figure 3, PDF page 7",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "tcp",
+      "pdf_page": 7,
+      "file": "fig-04-tcp.png",
+      "crop_normalized": [
+        0.10079358146473233,
+        0.5946441934219435,
+        0.8989527546885815,
+        0.935840786801126
+      ],
+      "crop_pdf_points": [
+        60.0,
+        500.625,
+        535.125,
+        787.875
+      ],
+      "crop_pixels": [
+        160,
+        1335,
+        1427,
+        2101
+      ],
+      "dpi": 192,
+      "size_px": [
+        1267,
+        766
+      ],
+      "sha256": "706786bb3b291ab2332e2a389778188781734ddff8dd33453cd632430af50561",
+      "original_caption_source": "Figure 4, PDF page 7",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "architecture",
+      "pdf_page": 8,
+      "file": "fig-05-architecture.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.3750489968998325,
+        0.9014725942251998,
+        0.921587143213484
+      ],
+      "crop_pdf_points": [
+        58.5,
+        315.75,
+        536.625,
+        775.875
+      ],
+      "crop_pixels": [
+        156,
+        842,
+        1431,
+        2069
+      ],
+      "dpi": 192,
+      "size_px": [
+        1275,
+        1227
+      ],
+      "sha256": "0939926deed5b377333343f16869cd3bb0abedeecfcf191e980e8d079b1e4f53",
+      "original_caption_source": "Figure 5, PDF page 8",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 8",
+      "role": "inference",
+      "pdf_page": 12,
+      "file": "fig-08-inference.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.2356305455582083,
+        0.9014725942251998,
+        0.6926379930869828
+      ],
+      "crop_pdf_points": [
+        58.5,
+        198.375,
+        536.625,
+        583.125
+      ],
+      "crop_pixels": [
+        156,
+        529,
+        1431,
+        1555
+      ],
+      "dpi": 192,
+      "size_px": [
+        1275,
+        1026
+      ],
+      "sha256": "bd5a5ff8702676229d6cb1ee477909f962214d2cbac165813c0f13bff5e66bfd",
+      "original_caption_source": "Figure 8, PDF page 12",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 13",
+      "role": "thinking",
+      "pdf_page": 16,
+      "file": "fig-13-thinking.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.48373302925560346,
+        0.9014725942251998,
+        0.8356198553255176
+      ],
+      "crop_pdf_points": [
+        58.5,
+        407.25,
+        536.625,
+        703.5
+      ],
+      "crop_pixels": [
+        156,
+        1086,
+        1431,
+        1876
+      ],
+      "dpi": 192,
+      "size_px": [
+        1275,
+        790
+      ],
+      "sha256": "385b79bf29559128fc3695df13a66edab947397b1cdf5a1c73cef72a77be848d",
+      "original_caption_source": "Figure 13, PDF page 16",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 14d",
+      "role": "recovery",
+      "pdf_page": 19,
+      "file": "fig-14d-recovery.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.24810248369739515,
+        0.9014725942251998,
+        0.6748209386024303
+      ],
+      "crop_pdf_points": [
+        58.5,
+        208.875,
+        536.625,
+        568.125
+      ],
+      "crop_pixels": [
+        156,
+        557,
+        1431,
+        1515
+      ],
+      "dpi": 192,
+      "size_px": [
+        1275,
+        958
+      ],
+      "sha256": "7b9f5effa308981a5caed53b788715b37370165b30caa03b47c22b396ab73668",
+      "original_caption_source": "Figure 14d, PDF page 19",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 15",
+      "role": "robots",
+      "pdf_page": 20,
+      "file": "fig-15-robots.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.0641413961443894,
+        0.9014725942251998,
+        0.5305027972775541
+      ],
+      "crop_pdf_points": [
+        58.5,
+        54.0,
+        536.625,
+        446.625
+      ],
+      "crop_pixels": [
+        156,
+        144,
+        1431,
+        1191
+      ],
+      "dpi": 192,
+      "size_px": [
+        1275,
+        1047
+      ],
+      "sha256": "5015665f68d2bb58a965967da791d1043b605294409532752b8958fa359c112c",
+      "original_caption_source": "Figure 15, PDF page 20",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 19",
+      "role": "g1",
+      "pdf_page": 26,
+      "file": "fig-19-g1.png",
+      "crop_normalized": [
+        0.09827374192811403,
+        0.21603178562520045,
+        0.9014725942251998,
+        0.7892955136656808
+      ],
+      "crop_pdf_points": [
+        58.5,
+        181.875,
+        536.625,
+        664.5
+      ],
+      "crop_pixels": [
+        156,
+        485,
+        1431,
+        1772
+      ],
+      "dpi": 192,
+      "size_px": [
+        1275,
+        1287
+      ],
+      "sha256": "d71a4d0ae5e1861fd18fcbd1f66a1de166063e98b90e364a73dbc028f1957f5e",
+      "original_caption_source": "Figure 19, PDF page 26",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    }
+  ],
+  "source_document": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf"
+}

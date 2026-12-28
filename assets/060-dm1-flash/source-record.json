@@ -1,0 +1,18 @@
+{
+  "title": "DM1-Flash: Towards Dexterous Intelligence",
+  "version": "Dexmal Technical Report, released 2026-12-28",
+  "authors": "Dexmal Team",
+  "project": "https://github.com/dexmal/opendm",
+  "source_url": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+  "pages": 29,
+  "sha256": "e1b3d47134a68637ebedc0168dfbc30c531498afecf7f953b1a96b534add8a14",
+  "checked_on": "2026-12-28",
+  "author_code_executed": false,
+  "review": [
+    "Sections 2 to 4 describe temporal alignment, data curation, stop-gradient and simulation corrections.",
+    "Table 1 and Section 6.2 use 534 trials per model or mode. Table 1 time is conditional on success.",
+    "Table 2 uses a separate 78-task subset. The eight configurations have different training exposure.",
+    "Section 6.6 and Table 8 use two separately fine-tuned simulated G1 policies."
+  ],
+  "source_document": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf"
+}

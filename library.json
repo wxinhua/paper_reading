@@ -7373,6 +7373,113 @@
         "checked_on": "2026-12-28",
         "value": "Official project page includes the paper and visualizations. No public code or model links found on that page. No reproduction attempted."
       }
+    },
+    {
+      "id": "060",
+      "short_title": "DM1-Flash",
+      "title": "DM1-Flash: Towards Dexterous Intelligence",
+      "version": "Dexmal Technical Report, released 2026-12-28",
+      "released_on": "2026-12-28",
+      "read_on": "2026-12-28",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "robot-manipulation",
+      "classification_reason": "主要贡献为跨构型操作中的具身推理、动作监督与在线纠错。仿真 G1 移动操作属于下游专项微调。",
+      "note_path": "papers/060-dm1-flash.md",
+      "reader_path": "dm1-flash.html",
+      "library_summary": "把短时文字计划与同一段连续动作对齐，再用仿真专家接管轨迹训练纠错。178 项真机任务中，显式推理让成功率从 54.87% 升至 62.92%。仿真 G1 另经专项微调，234 项任务总体成功率为 50.26%。",
+      "platform": "DOS W1 / ALOHA / Franka / Dual ARX5 / Dual PiperX / YAM / SO-101 / SO-101 + NexArm / simulated Unitree G1",
+      "evidence": "simulation-and-real-robot",
+      "tags": [
+        "DM1-Flash",
+        "Dexmal",
+        "VLA",
+        "embodied reasoning",
+        "flow matching",
+        "cross-embodiment",
+        "TCP",
+        "expert intervention",
+        "LocoManiLab",
+        "Unitree G1"
+      ],
+      "sources": {
+        "paper": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+        "full_text": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+        "project": "https://github.com/dexmal/opendm",
+        "model": "https://huggingface.co/Dexmal/DM1-Flash",
+        "g1": "https://huggingface.co/Dexmal/DM1-Flash-LocoManiLab",
+        "inference": "https://github.com/dexmal/dexinf",
+        "pages": 29,
+        "sha256": "e1b3d47134a68637ebedc0168dfbc30c531498afecf7f953b1a96b534add8a14",
+        "source_record": "assets/060-dm1-flash/source-record.json"
+      },
+      "figures_manifest": "assets/060-dm1-flash/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/060-dm1-flash/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "annotations",
+          "page": 5,
+          "path": "assets/060-dm1-flash/fig-02-annotations.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "curation",
+          "page": 7,
+          "path": "assets/060-dm1-flash/fig-03-curation.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "tcp",
+          "page": 7,
+          "path": "assets/060-dm1-flash/fig-04-tcp.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "architecture",
+          "page": 8,
+          "path": "assets/060-dm1-flash/fig-05-architecture.png"
+        },
+        {
+          "figure": "Figure 8",
+          "role": "inference",
+          "page": 12,
+          "path": "assets/060-dm1-flash/fig-08-inference.png"
+        },
+        {
+          "figure": "Figure 13",
+          "role": "thinking",
+          "page": 16,
+          "path": "assets/060-dm1-flash/fig-13-thinking.png"
+        },
+        {
+          "figure": "Figure 14d",
+          "role": "recovery",
+          "page": 19,
+          "path": "assets/060-dm1-flash/fig-14d-recovery.png"
+        },
+        {
+          "figure": "Figure 15",
+          "role": "robots",
+          "page": 20,
+          "path": "assets/060-dm1-flash/fig-15-robots.png"
+        },
+        {
+          "figure": "Figure 19",
+          "role": "g1",
+          "page": 26,
+          "path": "assets/060-dm1-flash/fig-19-g1.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-28",
+        "value": "Official release includes weights, separate G1 checkpoints and inference code. No reproduction attempted."
+      }
     }
   ],
   "batches": [
