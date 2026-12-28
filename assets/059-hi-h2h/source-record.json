@@ -1,0 +1,18 @@
+{
+  "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+  "version": "arXiv:2612.40758v1, 2026-12-24",
+  "authors": "Ming Yang, Lulu Tang, Zhaowei Lu, Xin Deng, Hao Ji, Jingming Wu, Siyu Chen, Xinrun Xu, Yibo Peng, Ziluo Ding, Zhiyuan Xu, Jian Tang, Tiejun Huang",
+  "project": "https://hi-h2h.github.io/",
+  "source_url": "https://arxiv.org/pdf/2612.40758v1",
+  "pages": 21,
+  "sha256": "1be53e820893ad0999c20049e37b11448956ec98e7612c71b816da49309f2c3c",
+  "checked_on": "2026-12-28",
+  "author_code_executed": false,
+  "review": [
+    "Table 1 and Tables S8-S9 compare real and simulated results separately over 50 trials per setting.",
+    "Figure 4 and Table S7 report open-loop errors after 360 minutes of robot post-training. Table S4 fixes 80 minutes for data selection.",
+    "Appendices C-E define the 47-channel interface, 40-frame prediction and 5-frame RTC overlap.",
+    "Appendix E.2 and reference 5 say Revo 2 while section 4.1 says Reno2."
+  ],
+  "source_document": "https://arxiv.org/pdf/2612.40758v1"
+}

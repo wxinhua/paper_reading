@@ -4,13 +4,13 @@
 
 **[在线阅读目录](https://wxinhua.github.io/paper_reading/)** · [统一笔记模板](template.md) · [维护说明](CONTRIBUTING.md)
 
-当前共 **58 篇**，保存 **243 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
+当前共 **59 篇**，保存 **252 张论文原图**。图片保留原图注，来源记录包含论文版本、页码、裁剪参数和校验值。编号按全库顺序累积。
 
 ## 分类
 
-**Wholebody Intelligence · 48 篇**
+**Wholebody Intelligence · 49 篇**
 
-- [大脑模型与任务策略 · 29 篇](https://wxinhua.github.io/paper_reading/#subcategory-brain-models)：VLA / VAM / WAM、视觉任务策略、文字动作生成、世界模型与高层规划。
+- [大脑模型与任务策略 · 30 篇](https://wxinhua.github.io/paper_reading/#subcategory-brain-models)：VLA / VAM / WAM、视觉任务策略、文字动作生成、世界模型与高层规划。
 - [运动控制与重定向 · 6 篇](https://wxinhua.github.io/paper_reading/#subcategory-motion-control)：GMT / WBC 类全身跟踪、关节控制、重定向 / IK 与部署时参考运动复用。
 - [数据、基准与综述 · 13 篇](https://wxinhua.github.io/paper_reading/#subcategory-data-and-evaluation)：示范对齐与生成、仿真基础设施、评测与综述。
 
@@ -92,6 +92,7 @@
 - 056 · [Steerable Policies · 用指点、方向和子任务引导机械臂](papers/056-steerable-policies.md)
 - 057 · [DexWLA · 人类视频、触觉与灵巧手纠错](papers/057-dexwla.md)
 - 058 · [RMA · 让动作读取跨时刻的视觉与触觉关系](papers/058-rma.md)
+- 059 · [Hi-H2H · 用任务相关的人类动作减少全身策略所需的真机示范](papers/059-hi-h2h.md)
 
 ## 更新方式
 
@@ -117,5 +118,5 @@ python3 tools/build_site.py
 
 论文图片与论文内容的权利归原作者；各笔记和图像记录保留原始出处。论文事实与阅读者判断分开；不同实验协议下的成功率不直接排名。
 
-最后整理：**2026-12-24**。
+最后整理：**2026-12-28**。
 

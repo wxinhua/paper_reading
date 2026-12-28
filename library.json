@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-24",
+  "updated_on": "2026-12-28",
   "papers": [
     {
       "id": "001",
@@ -7268,6 +7268,110 @@
       "code_status": {
         "checked_on": "2026-12-24",
         "value": "Inspected FastWAM and ME-Dex source at 62184c7. Model link from official project. Weight contents unverified. No author code executed."
+      }
+    },
+    {
+      "id": "059",
+      "short_title": "Hi-H2H",
+      "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+      "arxiv_id": "2612.40758",
+      "version": "arXiv:2612.40758v1, 2026-12-24",
+      "submitted_on": "2026-12-24",
+      "read_on": "2026-12-28",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "wholebody-intelligence",
+      "subcategory": "brain-models",
+      "related_subcategories": [
+        "motion-control",
+        "data-and-evaluation"
+      ],
+      "classification_reason": "主要贡献是用任务相关的人类动作中期训练全身策略。关联头部锚定的运动重定向和示范筛选。",
+      "note_path": "papers/059-hi-h2h.md",
+      "reader_path": "hi-h2h.html",
+      "library_summary": "把同步采集的人类第一视角、全身与手指动作用 Ego-IK 转成 47 维机器人监督。固定 120 分钟真机示范，约 25 小时人类中期训练让 GR00T 和 FasterWAM 在五项真机任务上分别从 50% 升至 84%、34% 升至 76%。",
+      "platform": "Tiangong 3.0 / Revo 2 / Jetson Thor / Isaac Lab",
+      "evidence": "simulation-and-real-robot",
+      "tags": [
+        "Hi-H2H",
+        "Ego-IK",
+        "human-motion",
+        "mid-training",
+        "GR00T N1.7",
+        "FasterWAM",
+        "loco-manipulation",
+        "Tiangong 3.0",
+        "retargeting"
+      ],
+      "sources": {
+        "paper": "https://arxiv.org/abs/2612.40758v1",
+        "full_text": "https://arxiv.org/pdf/2612.40758v1",
+        "project": "https://hi-h2h.github.io/",
+        "paper_license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "pages": 21,
+        "sha256": "1be53e820893ad0999c20049e37b11448956ec98e7612c71b816da49309f2c3c",
+        "source_record": "assets/059-hi-h2h/source-record.json"
+      },
+      "figures_manifest": "assets/059-hi-h2h/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 3,
+          "path": "assets/059-hi-h2h/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 2",
+          "role": "supervision",
+          "page": 4,
+          "path": "assets/059-hi-h2h/fig-02-supervision.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "relevance",
+          "page": 6,
+          "path": "assets/059-hi-h2h/fig-03-relevance.png"
+        },
+        {
+          "figure": "Figure 4",
+          "role": "errors",
+          "page": 7,
+          "path": "assets/059-hi-h2h/fig-04-errors.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "scaling",
+          "page": 8,
+          "path": "assets/059-hi-h2h/fig-05-scaling.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "walking",
+          "page": 8,
+          "path": "assets/059-hi-h2h/fig-06-walking.png"
+        },
+        {
+          "figure": "Figure S1",
+          "role": "capture",
+          "page": 12,
+          "path": "assets/059-hi-h2h/fig-s1-capture.png"
+        },
+        {
+          "figure": "Figure S2",
+          "role": "selection",
+          "page": 17,
+          "path": "assets/059-hi-h2h/fig-s2-selection.png"
+        },
+        {
+          "figure": "Figure S3",
+          "role": "real",
+          "page": 19,
+          "path": "assets/059-hi-h2h/fig-s3-real.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-28",
+        "value": "Official project page includes the paper and visualizations. No public code or model links found on that page. No reproduction attempted."
       }
     }
   ],

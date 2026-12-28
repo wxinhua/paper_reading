@@ -1,0 +1,320 @@
+{
+  "paper_id": "059",
+  "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+  "source_url": "https://arxiv.org/pdf/2612.40758v1",
+  "source_version": "arXiv:2612.40758v1, 2026-12-24",
+  "source_sha256": "1be53e820893ad0999c20049e37b11448956ec98e7612c71b816da49309f2c3c",
+  "source_pages": 21,
+  "page_size_points": [
+    612,
+    792
+  ],
+  "extracted_on": "2026-12-28",
+  "extraction": "Poppler crop of original PDF with caption, no redrawing",
+  "attribution": {
+    "authors": "Ming Yang, Lulu Tang, Zhaowei Lu, Xin Deng, Hao Ji, Jingming Wu, Siyu Chen, Xinrun Xu, Yibo Peng, Ziluo Ding, Zhiyuan Xu, Jian Tang, Tiejun Huang",
+    "paper": "https://arxiv.org/pdf/2612.40758v1",
+    "publication_license_record": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "change": "Figure and original caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 3,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.08010012515644556,
+        0.0793036750483559,
+        0.9201501877346684,
+        0.5555125725338491
+      ],
+      "crop_pdf_points": [
+        49.02127659574468,
+        62.808510638297875,
+        563.131914893617,
+        439.9659574468085
+      ],
+      "crop_pixels": [
+        160,
+        205,
+        1838,
+        1436
+      ],
+      "dpi": 235,
+      "size_px": [
+        1678,
+        1231
+      ],
+      "sha256": "6f62d143af0af38623639853aeb8354262fea8b8dc1e1c57140c9e9c95b6e182",
+      "original_caption_source": "Figure 1, PDF page 3",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 2",
+      "role": "supervision",
+      "pdf_page": 4,
+      "file": "fig-02-supervision.png",
+      "crop_normalized": [
+        0.0821026282853567,
+        0.0793036750483559,
+        0.49511889862327907,
+        0.33500967117988395
+      ],
+      "crop_pdf_points": [
+        50.246808510638296,
+        62.808510638297875,
+        303.0127659574468,
+        265.3276595744681
+      ],
+      "crop_pixels": [
+        164,
+        205,
+        989,
+        866
+      ],
+      "dpi": 235,
+      "size_px": [
+        825,
+        661
+      ],
+      "sha256": "47efcd2eb8f7f7e7a91bd85f41d93fd124916a76578e21a84de648b5243a438c",
+      "original_caption_source": "Figure 2, PDF page 4",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "relevance",
+      "pdf_page": 6,
+      "file": "fig-03-relevance.png",
+      "crop_normalized": [
+        0.5096370463078849,
+        0.3427466150870406,
+        0.9181476846057572,
+        0.5903288201160541
+      ],
+      "crop_pdf_points": [
+        311.8978723404255,
+        271.45531914893616,
+        561.9063829787234,
+        467.5404255319149
+      ],
+      "crop_pixels": [
+        1018,
+        886,
+        1834,
+        1526
+      ],
+      "dpi": 235,
+      "size_px": [
+        816,
+        640
+      ],
+      "sha256": "9a13c1615f95ef7cdb6f8e4b9b02c0d5902666d981f747bffb5d329852a1eb93",
+      "original_caption_source": "Figure 3, PDF page 6",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 4",
+      "role": "errors",
+      "pdf_page": 7,
+      "file": "fig-04-errors.png",
+      "crop_normalized": [
+        0.5096370463078849,
+        0.07775628626692456,
+        0.9181476846057572,
+        0.3365570599613153
+      ],
+      "crop_pdf_points": [
+        311.8978723404255,
+        61.58297872340425,
+        561.9063829787234,
+        266.5531914893617
+      ],
+      "crop_pixels": [
+        1018,
+        201,
+        1834,
+        870
+      ],
+      "dpi": 235,
+      "size_px": [
+        816,
+        669
+      ],
+      "sha256": "45b9c83e283923d69745ecd473ee90c4061c6dfa1f028c5ce15f20c741f07518",
+      "original_caption_source": "Figure 4, PDF page 7",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "scaling",
+      "pdf_page": 8,
+      "file": "fig-05-scaling.png",
+      "crop_normalized": [
+        0.0821026282853567,
+        0.0793036750483559,
+        0.49511889862327907,
+        0.4889748549323017
+      ],
+      "crop_pdf_points": [
+        50.246808510638296,
+        62.808510638297875,
+        303.0127659574468,
+        387.26808510638296
+      ],
+      "crop_pixels": [
+        164,
+        205,
+        989,
+        1264
+      ],
+      "dpi": 235,
+      "size_px": [
+        825,
+        1059
+      ],
+      "sha256": "f0c7198fc4be080efa7e0db23babc0a733bd1c9336d640f72c4907be5e140993",
+      "original_caption_source": "Figure 5, PDF page 8",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "walking",
+      "pdf_page": 8,
+      "file": "fig-06-walking.png",
+      "crop_normalized": [
+        0.507133917396746,
+        0.0793036750483559,
+        0.9181476846057572,
+        0.26344294003868474
+      ],
+      "crop_pdf_points": [
+        310.3659574468085,
+        62.808510638297875,
+        561.9063829787234,
+        208.6468085106383
+      ],
+      "crop_pixels": [
+        1013,
+        205,
+        1834,
+        681
+      ],
+      "dpi": 235,
+      "size_px": [
+        821,
+        476
+      ],
+      "sha256": "dcf41e2eef70682b87475dd233d461773a77c8b1b5689b3b90b9eec7d0cdb88f",
+      "original_caption_source": "Figure 6, PDF page 8",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure S1",
+      "role": "capture",
+      "pdf_page": 12,
+      "file": "fig-s1-capture.png",
+      "crop_normalized": [
+        0.507133917396746,
+        0.1493230174081238,
+        0.9181476846057572,
+        0.6665377176015475
+      ],
+      "crop_pdf_points": [
+        310.3659574468085,
+        118.26382978723404,
+        561.9063829787234,
+        527.8978723404256
+      ],
+      "crop_pixels": [
+        1013,
+        386,
+        1834,
+        1723
+      ],
+      "dpi": 235,
+      "size_px": [
+        821,
+        1337
+      ],
+      "sha256": "26c40bb649051562b7570a1b57ae08fa86483135ecbd0959df69dc4725cf2c38",
+      "original_caption_source": "Figure S1, PDF page 12",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure S2",
+      "role": "selection",
+      "pdf_page": 17,
+      "file": "fig-s2-selection.png",
+      "crop_normalized": [
+        0.0821026282853567,
+        0.07775628626692456,
+        0.9181476846057572,
+        0.5458413926499033
+      ],
+      "crop_pdf_points": [
+        50.246808510638296,
+        61.58297872340425,
+        561.9063829787234,
+        432.3063829787234
+      ],
+      "crop_pixels": [
+        164,
+        201,
+        1834,
+        1411
+      ],
+      "dpi": 235,
+      "size_px": [
+        1670,
+        1210
+      ],
+      "sha256": "139beb182d83d9daab90fb610024198850f7075e9e28e8de1c52dc7cdfa44160",
+      "original_caption_source": "Figure S2, PDF page 17",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure S3",
+      "role": "real",
+      "pdf_page": 19,
+      "file": "fig-s3-real.png",
+      "crop_normalized": [
+        0.0821026282853567,
+        0.0793036750483559,
+        0.9181476846057572,
+        0.6541586073500967
+      ],
+      "crop_pdf_points": [
+        50.246808510638296,
+        62.808510638297875,
+        561.9063829787234,
+        518.0936170212766
+      ],
+      "crop_pixels": [
+        164,
+        205,
+        1834,
+        1691
+      ],
+      "dpi": 235,
+      "size_px": [
+        1670,
+        1486
+      ],
+      "sha256": "dcd1e2b29757efabbbe7ad6eba4633c00e40e25d572be69afb36ce4c77dbf122",
+      "original_caption_source": "Figure S3, PDF page 19",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    }
+  ],
+  "source_document": "https://arxiv.org/pdf/2612.40758v1"
+}
