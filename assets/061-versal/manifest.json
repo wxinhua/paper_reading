@@ -1,0 +1,385 @@
+{
+  "paper_id": "061",
+  "title": "Versal: Generalizable, Language-Steerable Control Across Every Robot",
+  "source_url": "https://latentversetech.com/assets/docs/versal_technical_report.pdf",
+  "source_version": "LatentVerse Technical Report, December 2026",
+  "source_sha256": "556111352e3f2de3eaff4fdc2a6c2982b961ae1190cf3fc61a9cebd76f4eefe8",
+  "source_pages": 25,
+  "page_size_points": [
+    595.276,
+    841.89
+  ],
+  "extracted_on": "2026-12-29",
+  "extraction": "Poppler crop of original PDF with caption, no redrawing",
+  "attribution": {
+    "authors": "LatentVerse Team",
+    "paper": "https://latentversetech.com/assets/docs/versal_technical_report.pdf",
+    "change": "Figure and original caption cropped from page"
+  },
+  "figures": [
+    {
+      "figure": "Figure 1",
+      "role": "overview",
+      "pdf_page": 1,
+      "file": "fig-01-overview.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.6286053877130636,
+        0.9241424409319423,
+        0.9446815763938643
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        529.2165898617511,
+        550.1198156682028,
+        795.3179723502304
+      ],
+      "crop_pixels": [
+        136,
+        1595,
+        1658,
+        2397
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        802
+      ],
+      "sha256": "d15ed9488469053bb1ca8d77354f430ada23c1504c61995256ecff0ee3ba9bf1",
+      "original_caption_source": "Figure 1, PDF page 1",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 3",
+      "role": "data",
+      "pdf_page": 4,
+      "file": "fig-03-data.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.3803161123154272,
+        0.9241424409319423,
+        0.7019098404495088
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        320.184331797235,
+        550.1198156682028,
+        590.9308755760369
+      ],
+      "crop_pixels": [
+        136,
+        965,
+        1658,
+        1781
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        816
+      ],
+      "sha256": "dd2a6f27efc28e8e81d1377f1f7bd25d934a17fe2eaf166ade6ad80155677300",
+      "original_caption_source": "Figure 3, PDF page 4",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 5",
+      "role": "architecture",
+      "pdf_page": 6,
+      "file": "fig-05-architecture.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.08749241133059568,
+        0.9241424409319423,
+        0.43036807735590316
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        73.6589861751152,
+        550.1198156682028,
+        362.3225806451613
+      ],
+      "crop_pixels": [
+        136,
+        222,
+        1658,
+        1092
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        870
+      ],
+      "sha256": "33a9c7f1a1014bc32d68e7a95d9537f4b424993b608cf121e3fd1faf1f7f1446",
+      "original_caption_source": "Figure 5, PDF page 6",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 6",
+      "role": "agent",
+      "pdf_page": 8,
+      "file": "fig-06-agent.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.05162840488427043,
+        0.9241424409319423,
+        0.3677045935650711
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        43.465437788018434,
+        550.1198156682028,
+        309.5668202764977
+      ],
+      "crop_pixels": [
+        136,
+        131,
+        1658,
+        933
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        802
+      ],
+      "sha256": "407da15c24dd1b7cc35ae60c8e89e0037e504bddf73a70c7582c15908f52833e",
+      "original_caption_source": "Figure 6, PDF page 8",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 8",
+      "role": "transfer",
+      "pdf_page": 9,
+      "file": "fig-08-transfer.png",
+      "crop_normalized": [
+        0.557941244495099,
+        0.7464442660367038,
+        0.9219129054894043,
+        0.9517755556909396
+      ],
+      "crop_pdf_points": [
+        332.1290322580645,
+        628.4239631336405,
+        548.7926267281106,
+        801.2903225806451
+      ],
+      "crop_pixels": [
+        1001,
+        1894,
+        1654,
+        2415
+      ],
+      "dpi": 217,
+      "size_px": [
+        653,
+        521
+      ],
+      "sha256": "6cf15d3e6e52197fda31d218d941be460168d073b8755d97a177ab2413740408",
+      "original_caption_source": "Figure 8, PDF page 9",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 9",
+      "role": "benchmark",
+      "pdf_page": 10,
+      "file": "fig-09-benchmark.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.4981549906390674,
+        0.9241424409319423,
+        0.8284191379140187
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        419.39170506912444,
+        550.1198156682028,
+        697.4377880184331
+      ],
+      "crop_pixels": [
+        136,
+        1264,
+        1658,
+        2102
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        838
+      ],
+      "sha256": "9065a680681749f8dae2c37cc1f8885658419200c9223fb25bc4a1a7ecba7aa8",
+      "original_caption_source": "Figure 9, PDF page 10",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 11",
+      "role": "adaptation",
+      "pdf_page": 12,
+      "file": "fig-11-adaptation.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.7141272492389161,
+        0.9241424409319423,
+        0.9498050058861965
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        601.2165898617511,
+        550.1198156682028,
+        799.63133640553
+      ],
+      "crop_pixels": [
+        136,
+        1812,
+        1658,
+        2410
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        598
+      ],
+      "sha256": "14f84e3e8c4452f833bf16ab5450595673edb77156244e875f1f871c5d9a622d",
+      "original_caption_source": "Figure 11, PDF page 12",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 13",
+      "role": "robodojo",
+      "pdf_page": 13,
+      "file": "fig-13-robodojo.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.5036725300923481,
+        0.9241424409319423,
+        0.7874317019753613
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        424.036866359447,
+        550.1198156682028,
+        662.9308755760369
+      ],
+      "crop_pixels": [
+        136,
+        1278,
+        1658,
+        1998
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        720
+      ],
+      "sha256": "e1f2087f93fb56624eb0fbd29c3e2d7dc474dec25ad7d838c48e74383331ce91",
+      "original_caption_source": "Figure 13, PDF page 13",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 14",
+      "role": "prompts",
+      "pdf_page": 14,
+      "file": "fig-14-prompts.png",
+      "crop_normalized": [
+        0.07803374048882504,
+        0.04808141523573277,
+        0.5428918802579685,
+        0.23764830645202342
+      ],
+      "crop_pdf_points": [
+        46.45161290322581,
+        40.47926267281106,
+        323.1705069124424,
+        200.073732718894
+      ],
+      "crop_pixels": [
+        140,
+        122,
+        974,
+        603
+      ],
+      "dpi": 217,
+      "size_px": [
+        834,
+        481
+      ],
+      "sha256": "dfed0a355d05412c9a6a9dfe424c94aa7e06eb058297b605bd4a12c7d42d62f3",
+      "original_caption_source": "Figure 14, PDF page 14",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 16",
+      "role": "frames",
+      "pdf_page": 15,
+      "file": "fig-16-frames.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.05005196504047592,
+        0.9241424409319423,
+        0.3141056388760575
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        42.13824884792627,
+        550.1198156682028,
+        264.44239631336404
+      ],
+      "crop_pixels": [
+        136,
+        127,
+        1658,
+        797
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        670
+      ],
+      "sha256": "ff37f72ab9294cccc935518196dcfea73c6e1fd8c0d8ca28f76a00fbb2001730",
+      "original_caption_source": "Figure 16, PDF page 15",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    },
+    {
+      "figure": "Figure 17",
+      "role": "attention",
+      "pdf_page": 20,
+      "file": "fig-17-attention.png",
+      "crop_normalized": [
+        0.07580420504628717,
+        0.08039843203352036,
+        0.9241424409319423,
+        0.41420956895700933
+      ],
+      "crop_pdf_points": [
+        45.12442396313364,
+        67.68663594470046,
+        550.1198156682028,
+        348.71889400921657
+      ],
+      "crop_pixels": [
+        136,
+        204,
+        1658,
+        1051
+      ],
+      "dpi": 217,
+      "size_px": [
+        1522,
+        847
+      ],
+      "sha256": "388f702ba3a3bfce94c08eff33c17a993810915e9b9d8ee293281335dc4a61f6",
+      "original_caption_source": "Figure 17, PDF page 20",
+      "caption_preserved_in_image": true,
+      "visual_review": "Verified figure and caption in rendered crop"
+    }
+  ],
+  "source_document": "https://latentversetech.com/assets/docs/versal_technical_report.pdf"
+}

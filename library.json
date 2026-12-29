@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library_title": "全身智能 · Paper 笔记库",
-  "updated_on": "2026-12-28",
+  "updated_on": "2026-12-29",
   "papers": [
     {
       "id": "001",
@@ -7479,6 +7479,117 @@
       "code_status": {
         "checked_on": "2026-12-28",
         "value": "Official release includes weights, separate G1 checkpoints and inference code. No reproduction attempted."
+      }
+    },
+    {
+      "id": "061",
+      "short_title": "Versal",
+      "title": "Versal: Generalizable, Language-Steerable Control Across Every Robot",
+      "version": "LatentVerse Technical Report, December 2026",
+      "read_on": "2026-12-29",
+      "status": "summarized_not_reproduced",
+      "source_origin": "public_paper_and_official_materials",
+      "category": "robot-manipulation",
+      "classification_reason": "研究跨机械臂的语言控制、双相机指尖动作表示与分层接管。主实验没有直接验证步态或全身平衡。",
+      "note_path": "papers/061-versal.md",
+      "reader_path": "versal.html",
+      "library_summary": "用细粒度语言区分抓哪里、怎么抓，在主相机和腕相机坐标下同时监督指尖运动。Versal-9B 在 YAM 的 22 项真机任务上成功率为 92.7%，迁移到未见的 Tianji 与 LimX 后平均为 52.5%。",
+      "platform": "YAM / Tianji / LimX / VersalScope / RoboDojo",
+      "evidence": "simulation-and-real-robot",
+      "tags": [
+        "Versal",
+        "LatentVerse",
+        "VersalScope",
+        "cross-embodiment",
+        "language steering",
+        "dual-camera TCP",
+        "flow matching",
+        "DAgger",
+        "UAM",
+        "Astra"
+      ],
+      "sources": {
+        "paper": "https://latentversetech.com/assets/docs/versal_technical_report.pdf",
+        "full_text": "https://latentversetech.com/assets/docs/versal_technical_report.pdf",
+        "project": "https://github.com/LatentVerseTech/Versal",
+        "benchmark": "https://github.com/LatentVerseTech/VersalScope",
+        "usage": "https://github.com/LatentVerseTech/Versal/blob/main/docs/USAGE.md",
+        "pages": 25,
+        "sha256": "556111352e3f2de3eaff4fdc2a6c2982b961ae1190cf3fc61a9cebd76f4eefe8",
+        "source_record": "assets/061-versal/source-record.json"
+      },
+      "figures_manifest": "assets/061-versal/manifest.json",
+      "figures": [
+        {
+          "figure": "Figure 1",
+          "role": "overview",
+          "page": 1,
+          "path": "assets/061-versal/fig-01-overview.png"
+        },
+        {
+          "figure": "Figure 3",
+          "role": "data",
+          "page": 4,
+          "path": "assets/061-versal/fig-03-data.png"
+        },
+        {
+          "figure": "Figure 5",
+          "role": "architecture",
+          "page": 6,
+          "path": "assets/061-versal/fig-05-architecture.png"
+        },
+        {
+          "figure": "Figure 6",
+          "role": "agent",
+          "page": 8,
+          "path": "assets/061-versal/fig-06-agent.png"
+        },
+        {
+          "figure": "Figure 8",
+          "role": "transfer",
+          "page": 9,
+          "path": "assets/061-versal/fig-08-transfer.png"
+        },
+        {
+          "figure": "Figure 9",
+          "role": "benchmark",
+          "page": 10,
+          "path": "assets/061-versal/fig-09-benchmark.png"
+        },
+        {
+          "figure": "Figure 11",
+          "role": "adaptation",
+          "page": 12,
+          "path": "assets/061-versal/fig-11-adaptation.png"
+        },
+        {
+          "figure": "Figure 13",
+          "role": "robodojo",
+          "page": 13,
+          "path": "assets/061-versal/fig-13-robodojo.png"
+        },
+        {
+          "figure": "Figure 14",
+          "role": "prompts",
+          "page": 14,
+          "path": "assets/061-versal/fig-14-prompts.png"
+        },
+        {
+          "figure": "Figure 16",
+          "role": "frames",
+          "page": 15,
+          "path": "assets/061-versal/fig-16-frames.png"
+        },
+        {
+          "figure": "Figure 17",
+          "role": "attention",
+          "page": 20,
+          "path": "assets/061-versal/fig-17-attention.png"
+        }
+      ],
+      "code_status": {
+        "checked_on": "2026-12-29",
+        "value": "Official project lists 4B, 9B and 16B weights, inference and post-training guides. No reproduction attempted."
       }
     }
   ],

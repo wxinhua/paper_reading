@@ -1,0 +1,18 @@
+{
+  "title": "Versal: Generalizable, Language-Steerable Control Across Every Robot",
+  "version": "LatentVerse Technical Report, December 2026",
+  "authors": "LatentVerse Team",
+  "project": "https://github.com/LatentVerseTech/Versal",
+  "source_url": "https://latentversetech.com/assets/docs/versal_technical_report.pdf",
+  "pages": 25,
+  "sha256": "556111352e3f2de3eaff4fdc2a6c2982b961ae1190cf3fc61a9cebd76f4eefe8",
+  "checked_on": "2026-12-29",
+  "author_code_executed": false,
+  "review": [
+    "Section 2.2 and Appendix B separate 16B visual-dynamics supervision from the 4B and 9B two-expert models.",
+    "Sections 3.1 and 3.2 distinguish physical platforms from 1,800 simulated trials per policy. Table 4 includes simulation in the open corpus.",
+    "Section 3.3 uses 4B and human corrections. Section 3.4 compares two systems, not standalone Versal.",
+    "Figure 16 compares trained action representations and executed heads on YAM with 40 pick trials and 20 pen handover trials."
+  ],
+  "source_document": "https://latentversetech.com/assets/docs/versal_technical_report.pdf"
+}
